@@ -74,8 +74,8 @@ title: O klubie
       {% for t in site.data.trenerzy %}
       <div class="stack-sm">
         <img class="person-photo" src="{{ t.zdjecie | relative_url }}" alt="{{ t.imie }} – {{ t.funkcja }}" width="640" height="800" loading="lazy" decoding="async">
-        <b style="font-size:17px">{{ t.imie }}</b>
-        <span class="meta" style="font-size:14px">{{ t.funkcja }}</span>
+        <b class="coach-name">{{ t.imie }}</b>
+        <span class="meta coach-role">{{ t.funkcja }}</span>
       </div>
       {% endfor %}
     </div>
