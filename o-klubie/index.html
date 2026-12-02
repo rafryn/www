@@ -70,12 +70,12 @@ title: O klubie
 <section class="band-white" style="border-bottom:0">
   <div class="wrap section">
     <h2 class="h h-lg" style="margin-bottom:36px">Trenerzy</h2>
-    <div class="grid-4">
-      {% for i in (1..4) %}
+    <div class="grid-coaches">
+      {% for t in site.data.trenerzy %}
       <div class="stack-sm">
-        <div class="person-photo">[zdjęcie]</div>
-        <b style="font-size:17px">[Imię i nazwisko]</b>
-        <span class="meta" style="font-size:14px">[funkcja, grupa]</span>
+        <img class="person-photo" src="{{ t.zdjecie | relative_url }}" alt="{{ t.imie }} – trener Copernicus Toruń" width="640" height="800" loading="lazy" decoding="async">
+        <b style="font-size:17px">{{ t.imie }}</b>
+        <span class="meta" style="font-size:14px">{{ t.funkcja }}</span>
       </div>
       {% endfor %}
     </div>

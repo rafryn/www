@@ -134,7 +134,8 @@ p{margin:0}
 .package ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;color:var(--text)}
 
 /* ---- trenerzy ---- */
-.person-photo{height:260px;background:var(--soft);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--muted)}
+.person-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;background:var(--soft);border-radius:4px}
+.grid-coaches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:24px 16px}
 
 /* ---- zarząd ---- */
 .board{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));gap:32px 24px}
