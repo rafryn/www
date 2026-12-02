@@ -79,7 +79,7 @@ title: Partnerzy
         <a class="btn btn-orange" href="#kontakt">[Pobierz katalog (PDF)]</a>
         <a class="btn btn-line" href="mailto:{{ site.kontakt.email }}?subject=Wsp%C3%B3%C5%82praca%20partnerska">Napisz do nas</a>
       </div>
-      <p class="meta">lub zadzwoń: <a href="tel:{{ site.kontakt.telefon | remove: ' ' }}">{{ site.kontakt.telefon }}</a></p>
+      <p class="meta">Współpraca partnerska: {{ site.kontakt.partnerzy_osoba }}, {{ site.kontakt.partnerzy_funkcja }} – <a href="tel:{{ site.kontakt.partnerzy_telefon | remove: ' ' }}">{{ site.kontakt.partnerzy_telefon }}</a></p>
     </div>
   </div>
 </section>

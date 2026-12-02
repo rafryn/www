@@ -18,8 +18,12 @@ kontakt:
   ulica: "Targowa 32"
   kod_pocztowy: "87-100"
   miasto: "Toruń"
-  telefon: "+48 535 080 905"
+  telefon: "+48 535 080 905"   # ogólny, biuro klubu
   email: "info@copernicus-cycling.pl"
+  # Kontakt dla sponsorów i partnerów (strona Partnerzy)
+  partnerzy_osoba: "Rafał Rynkowski"
+  partnerzy_funkcja: "Wiceprezes Zarządu"
+  partnerzy_telefon: "+48 884 823 993"
   facebook: "https://www.facebook.com/copernicuscycling"
   instagram: "https://www.instagram.com/copernicus_amk"
 
