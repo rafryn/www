@@ -199,3 +199,6 @@ p{margin:0}
   .feature-body{padding:28px 24px}
   .title-sponsor .big{font-size:56px}
 }
+
+/* Telefon i e-mail nie łamią się w środku (np. „+48 / 535…”, „copernicus- / cycling.pl”) */
+a[href^="tel:"],a[href^="mailto:"]{white-space:nowrap}

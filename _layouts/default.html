@@ -10,6 +10,26 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsClub",
+    "name": "UKS Copernicus Toruń – Akademia Michała Kwiatkowskiego",
+    "sport": "Kolarstwo",
+    "url": "{{ '/' | absolute_url }}",
+    "logo": "{{ '/assets/img/logo/copernicus-full-black.png' | absolute_url }}",
+    "telephone": "{{ site.kontakt.telefon }}",
+    "email": "{{ site.kontakt.email }}",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "{{ site.kontakt.ulica }}",
+      "postalCode": "{{ site.kontakt.kod_pocztowy }}",
+      "addressLocality": "{{ site.kontakt.miasto }}",
+      "addressCountry": "PL"
+    },
+    "sameAs": ["{{ site.kontakt.facebook }}", "{{ site.kontakt.instagram }}"]
+  }
+  </script>
 </head>
 <body>
   {% if site.wersja_testowa %}

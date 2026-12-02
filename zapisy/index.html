@@ -51,6 +51,7 @@ title: Zapisy
       <button type="submit" class="btn btn-dark" style="min-height:52px">Wyślij zgłoszenie</button>
       <p class="form-msg" id="form-msg" role="status" hidden></p>
       <p class="meta">Po wysłaniu dostaniesz e-mail z numerem zgłoszenia. O zdrowie i badania lekarskie zapytamy dopiero przy przyjęciu.</p>
+      <p class="meta">Masz pytania przed zapisem? Zadzwoń: <a href="tel:{{ site.kontakt.telefon | remove: ' ' }}">{{ site.kontakt.telefon }}</a> lub napisz: <a href="mailto:{{ site.kontakt.email }}?subject=Pytanie%20o%20zapisy">{{ site.kontakt.email }}</a>.</p>
     </form>
   </div>
 </section>
@@ -68,10 +69,10 @@ title: Zapisy
 <section class="wrap" style="padding-bottom:88px;max-width:820px" id="rodo">
   <h2 class="h h-md" style="margin-bottom:16px">Informacja o przetwarzaniu danych osobowych</h2>
   <div class="rodo">
-    <p><b>Administrator:</b> Uczniowski Klub Sportowy Copernicus Toruń, {{ site.kontakt.adres }}, {{ site.kontakt.email }}.</p>
+    <p><b>Administrator:</b> Uczniowski Klub Sportowy Copernicus Toruń, {{ site.kontakt.adres }}, e‑mail: <a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a>, tel. <a href="tel:{{ site.kontakt.telefon | remove: ' ' }}">{{ site.kontakt.telefon }}</a>.</p>
     <p><b>Cel i podstawa:</b> rozpatrzenie zgłoszenia i kontakt w sprawie treningu – działania na żądanie osoby przed przystąpieniem do klubu (art. 6 ust. 1 lit. b RODO) oraz prawnie uzasadniony interes klubu w prowadzeniu naboru (art. 6 ust. 1 lit. f RODO).</p>
     <p><b>Okres przechowywania:</b> do zakończenia naboru, nie dłużej niż 12 miesięcy od zgłoszenia; w razie przyjęcia – zgodnie z zasadami członkostwa.</p>
-    <p><b>Prawa:</b> dostęp do danych, sprostowanie, usunięcie, ograniczenie przetwarzania, sprzeciw, skarga do Prezesa UODO. Podanie danych jest dobrowolne, ale niezbędne do rozpatrzenia zgłoszenia.</p>
+    <p><b>Prawa:</b> dostęp do danych, sprostowanie, usunięcie, ograniczenie przetwarzania, sprzeciw, skarga do Prezesa UODO. Wnioski w sprawie danych prosimy kierować na adres <a href="mailto:{{ site.kontakt.email }}?subject=Dane%20osobowe">{{ site.kontakt.email }}</a>. Podanie danych jest dobrowolne, ale niezbędne do rozpatrzenia zgłoszenia.</p>
     <p class="note">Projekt treści – do zatwierdzenia przez Zarząd.</p>
   </div>
 </section>

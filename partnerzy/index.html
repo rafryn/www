@@ -77,8 +77,9 @@ title: Partnerzy
       <p class="text">Pełna oferta z wizualizacjami strojów i floty jest w katalogu. Chętnie przygotujemy też propozycję szytą na miarę.</p>
       <div class="btns">
         <a class="btn btn-orange" href="#kontakt">[Pobierz katalog (PDF)]</a>
-        <a class="btn btn-line" href="#kontakt">[osoba do kontaktu]</a>
+        <a class="btn btn-line" href="mailto:{{ site.kontakt.email }}?subject=Wsp%C3%B3%C5%82praca%20partnerska">Napisz do nas</a>
       </div>
+      <p class="meta">lub zadzwoń: <a href="tel:{{ site.kontakt.telefon | remove: ' ' }}">{{ site.kontakt.telefon }}</a></p>
     </div>
   </div>
 </section>
