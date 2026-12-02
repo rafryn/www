@@ -6,9 +6,9 @@
     </div>
     <div class="stack-sm">
       <b>Kontakt</b>
-      <span>{{ site.kontakt.adres }}</span>
-      <span>{{ site.kontakt.telefon }}</span>
-      <span>{{ site.kontakt.email }}</span>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query={{ site.kontakt.adres | url_encode }}" rel="noopener">{{ site.kontakt.adres }}</a>
+      <a href="tel:{{ site.kontakt.telefon | remove: ' ' }}">{{ site.kontakt.telefon }}</a>
+      <a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a>
     </div>
     <nav class="stack-sm" aria-label="Menu w stopce">
       <b>Na skróty</b>
