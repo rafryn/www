@@ -73,7 +73,7 @@ title: O klubie
     <div class="grid-coaches">
       {% for t in site.data.trenerzy %}
       <div class="stack-sm">
-        <img class="person-photo" src="{{ t.zdjecie | relative_url }}" alt="{{ t.imie }} – trener Copernicus Toruń" width="640" height="800" loading="lazy" decoding="async">
+        <img class="person-photo" src="{{ t.zdjecie | relative_url }}" alt="{{ t.imie }} – {{ t.funkcja }}" width="640" height="800" loading="lazy" decoding="async">
         <b style="font-size:17px">{{ t.imie }}</b>
         <span class="meta" style="font-size:14px">{{ t.funkcja }}</span>
       </div>

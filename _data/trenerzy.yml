@@ -1,20 +1,19 @@
 # Trenerzy – kolejność = kolejność na stronie (O klubie → Trenerzy)
-# Zdjęcia: assets/img/trenerzy/, kadr 4:5 (640×800 px, ~50–60 KB).
-# Pliki źródłowe sesji: trener-1 = LB_08291, trener-2 = LB_08300,
-# trener-3 = LB_08302, trener-4 = LB_08306, trener-5 = LB_08340.
-# TODO: uzupełnić imię i nazwisko oraz funkcję każdego trenera.
-- imie: "[Imię i nazwisko]"
-  funkcja: "[funkcja, grupa]"
-  zdjecie: /assets/img/trenerzy/trener-1.jpg
-- imie: "[Imię i nazwisko]"
-  funkcja: "[funkcja, grupa]"
-  zdjecie: /assets/img/trenerzy/trener-2.jpg
-- imie: "[Imię i nazwisko]"
-  funkcja: "[funkcja, grupa]"
-  zdjecie: /assets/img/trenerzy/trener-3.jpg
-- imie: "[Imię i nazwisko]"
-  funkcja: "[funkcja, grupa]"
-  zdjecie: /assets/img/trenerzy/trener-4.jpg
-- imie: "[Imię i nazwisko]"
-  funkcja: "[funkcja, grupa]"
-  zdjecie: /assets/img/trenerzy/trener-5.jpg
+# Porządek wg grup wiekowych: Żak → Młodzik → Junior młodszy → Junior.
+# Zdjęcia: assets/img/trenerzy/, kadr 4:5 (640×800 px, ~50–65 KB).
+# Opis zawsze w formacie: "Trener grupy <grupa>".
+- imie: Andrzej Kiejnowski
+  funkcja: Trener grupy Żak
+  zdjecie: /assets/img/trenerzy/andrzej-kiejnowski.jpg
+- imie: Sławomir Baliński
+  funkcja: Trener grupy Młodzik
+  zdjecie: /assets/img/trenerzy/slawomir-balinski.jpg
+- imie: Tomasz Owsian
+  funkcja: Trener grupy Junior młodszy
+  zdjecie: /assets/img/trenerzy/tomasz-owsian.jpg
+- imie: Andrzej Wachowiak
+  funkcja: Trener grupy Junior młodszy
+  zdjecie: /assets/img/trenerzy/andrzej-wachowiak.jpg
+- imie: Błażej Janiaczyk
+  funkcja: Trener grupy Junior
+  zdjecie: /assets/img/trenerzy/blazej-janiaczyk.jpg
