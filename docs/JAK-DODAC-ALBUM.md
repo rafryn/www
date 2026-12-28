@@ -11,7 +11,8 @@ i – jeśli wybierzesz z niego zdjęcie do osiągnięcia – przy **osiągnięc
 - Zapisz **imię i nazwisko autora zdjęć** – pokazuje się pod zdjęciami.
 
 ## Krok po kroku
-1. Wejdź na **https://app.pagescms.org** i zaloguj się (*Sign in with GitHub*). Wybierz repozytorium `www`.
+1. Wejdź na **https://app.pagescms.org/github/rafryn/www** i zaloguj się (e-mailem z zaproszenia
+   albo przez *Sign in with GitHub*).
 2. Po lewej kliknij **Galeria – albumy**, potem przycisk dodawania nowego wpisu.
 3. Wypełnij pola:
    - **Nazwa wydarzenia** – np. „Mistrzostwa Polski juniorów na torze, Pruszków 2027”,
@@ -19,9 +20,10 @@ i – jeśli wybierzesz z niego zdjęcie do osiągnięcia – przy **osiągnięc
    - **Dyscyplina** – Szosa, Tor, Przełaj i MTB albo Z życia klubu,
    - **Miejsce** – miasto (za granicą także kraj), można zostawić puste,
    - **Autor zdjęć** – imię i nazwisko fotografa.
-4. **Zdjęcia:** kliknij pole *Zdjęcia* → otworzy się biblioteka → wejdź do folderu `galeria`
+4. **Zdjęcia:** kliknij pole *Zdjęcia* → biblioteka otworzy się od razu w folderze `galeria`
    → **Upload** → zaznacz wszystkie zdjęcia naraz (albo przeciągnij je z folderu na komputerze).
-   Poczekaj, aż się wgrają, zaznacz je i zatwierdź wybór.
+   Poczekaj, aż się wgrają, zaznacz je (klik w pierwsze, Shift+klik w ostatnie) i zatwierdź wybór.
+   Panel nada plikom unikalne nazwy, więc zdjęcia z różnych telefonów się nie nadpiszą.
    **Pierwsze zdjęcie to okładka** albumu – kolejność zmienisz, przeciągając miniatury.
 5. *(Opcjonalnie)* **Opisy wybranych zdjęć** – dodaj 2–3 opisy najważniejszych zdjęć, np.
    „Maria Okrucińska na podium w Montrealu”. Opis czytają osoby niewidome i widać go w powiększeniu.

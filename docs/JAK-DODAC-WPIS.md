@@ -1,12 +1,13 @@
 # Jak dodać aktualność (ok. 10 minut)
 
 ## Sposób 1 – panel treści (zalecany)
-1. Wejdź na **https://app.pagescms.org** → repozytorium `www` → **Aktualności** → dodaj nowy wpis.
+1. Wejdź na **https://app.pagescms.org/github/rafryn/www** → **Aktualności** → dodaj nowy wpis.
 2. Wpisz tytuł, wybierz kategorię, dodaj zdjęcie i jego opis („co widać na zdjęciu”), napisz treść.
    Pierwszy akapit pokaże się jako zapowiedź na liście aktualności.
-3. **Zapisz** – wpis będzie na stronie po 2–3 minutach. Data wpisu to dzień utworzenia.
-   Wpis z inną datą (np. relacja sprzed tygodnia): po zapisaniu poproś administratora o zmianę daty
-   w nazwie pliku albo skorzystaj ze sposobu 3.
+3. Przy pierwszym zapisie panel pokaże **nazwę pliku**, np. `2026-12-29-tytul-wpisu.md`.
+   Data na początku nazwy to data wpisu na stronie – dla relacji sprzed kilku dni zmień ją
+   na właściwą (format RRRR-MM-DD).
+4. **Zapisz** – wpis będzie na stronie po 2–3 minutach.
 
 Instrukcja pierwszego uruchomienia panelu: `docs/PANEL-TRESCI.md`.
 

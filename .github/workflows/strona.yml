@@ -46,7 +46,7 @@ jobs:
           python-version: "3.12"
 
       - name: Zainstaluj Pillow
-        run: pip install --quiet "pillow>=10,<13"
+        run: pip install --quiet "pillow>=10,<14"
 
       - name: Zmniejsz za duże zdjęcia i usuń dane GPS
         run: python3 scripts/obrazy.py repo assets/img

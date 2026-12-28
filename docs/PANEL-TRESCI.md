@@ -11,8 +11,11 @@ Panel pozwala zmieniać treści strony w przeglądarce, bez programisty i bez zn
 | Michał Kwiatkowski | strona Michał Kwiatkowski + zapowiedź na O klubie |
 | Aktualności | Aktualności i strona główna |
 
-Koszt: 0 zł (darmowa wersja Pages CMS i GitHub). Opłat wymagałoby dopiero trzymanie zdjęć
-w zewnętrznej chmurze, której nie używamy.
+Adres panelu dla tej strony: **https://app.pagescms.org/github/rafryn/www**
+
+Koszt: 0 zł. Pages CMS w wersji hostowanej jest bezpłatny (edycja, zdjęcia, zapraszanie osób).
+Płatny plan Pro (29 USD miesięcznie za projekt) daje role z ograniczonymi uprawnieniami i zdjęcia
+w zewnętrznej chmurze – klubowi nie jest potrzebny.
 
 ## 1. Jednorazowe uruchomienie (administrator, ok. 15 minut)
 
@@ -23,17 +26,29 @@ w zewnętrznej chmurze, której nie używamy.
    Potem *Actions* → *Strona* → *Run workflow*, żeby od razu opublikować stronę w nowym trybie.
    Po 2–3 minutach sprawdź, czy strona działa. Od teraz zdjęcia są w formacie WebP.
 3. **Połącz panel:** wejdź na https://app.pagescms.org → *Sign in with GitHub* → zainstaluj
-   aplikację Pages CMS i daj jej dostęp **tylko do repozytorium `www`**.
+   aplikację Pages CMS i daj jej dostęp **tylko do repozytorium `www`**. Potem otwórz
+   https://app.pagescms.org/github/rafryn/www.
 4. Otwórz repozytorium w panelu. Po lewej zobaczysz: *Galeria – albumy*, *Osiągnięcia*, *Dyscypliny*,
    *Trenerzy*, *Michał Kwiatkowski*, *Aktualności* oraz *Zdjęcia*.
 
 ## 2. Dostęp dla innych osób
 
-- **Z kontem GitHub (zalecane dla stałych redaktorów):** GitHub → *Settings* → *Collaborators* →
-  *Add people* → rola *Write*. Ta osoba loguje się na app.pagescms.org przez *Sign in with GitHub*.
-- Każda zmiana jest podpisana nazwą osoby i ma historię – pomyłkę da się cofnąć
-  (GitHub → *Commits* albo historia pliku w panelu).
-- Gdy ktoś kończy współpracę, usuń go z *Collaborators*.
+- **Bez konta GitHub (zalecane dla Zarządu i trenerów):** w panelu otwórz projekt →
+  *Collaborators* → *Invite collaborator* → wpisz adres e-mail. Zaproszona osoba dostaje e-mail
+  z linkiem i loguje się **tym samym adresem**. Może edytować treści i zdjęcia z listy powyżej,
+  ale nie zmieni konfiguracji ani nie zaprosi innych. Zapraszać może tylko administrator
+  (osoba z kontem GitHub i prawem zapisu do repozytorium).
+- **Z kontem GitHub (administratorzy):** GitHub → *Settings* → *Collaborators* → *Add people* →
+  rola *Write*; logowanie w panelu przez *Sign in with GitHub*.
+- Przed zaproszeniem zespołu zaproś siebie na drugi adres e-mail i zrób próbną zmianę –
+  zobaczysz panel oczami redaktora.
+- Pracuj na gałęzi **main** (nazwa gałęzi jest widoczna w panelu) – tylko zmiany na main trafiają na stronę.
+- Każda zmiana ma historię i da się ją cofnąć (GitHub → *Commits*). Zapisy osób zaproszonych e-mailem
+  są w historii podpisane jako aplikacja Pages CMS – ich adres e-mail nie trafia do publicznej
+  historii repozytorium. (Ustawienie `commit.identity: user` w `.pages.yml` podpisywałoby zmiany
+  imieniem i e-mailem redaktora, ale e-mail byłby wtedy publiczny.)
+- Dwie osoby edytują ten sam wpis? Panel pokaże obie wersje i poprosi o wybór – nic się nie nadpisze.
+- Gdy ktoś kończy współpracę, usuń go z *Collaborators* w panelu (i z GitHuba, jeśli miał tam dostęp).
 
 ## 3. Jak to działa po zapisaniu
 

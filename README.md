@@ -3,7 +3,7 @@
 Wersja testowa: https://rafryn.github.io/www/
 
 ## Treści zmieniasz w panelu – bez programisty
-Panel treści **Pages CMS** (https://app.pagescms.org): albumy galerii, osiągnięcia, dyscypliny,
+Panel treści **Pages CMS** (https://app.pagescms.org/github/rafryn/www): albumy galerii, osiągnięcia, dyscypliny,
 trenerzy, strona Michała Kwiatkowskiego i aktualności.
 
 - Pierwsze uruchomienie i dostęp dla osób z Zarządu: `docs/PANEL-TRESCI.md`

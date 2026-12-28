@@ -3,9 +3,9 @@ zawodnicy: "Mikołaj Legieć"
 tytul: "Wicemistrz Polski juniorów w jeździe indywidualnej na czas"
 medal: srebro
 impreza: "Mistrzostwa Polski"
-miejsce: ""
+miejsce: "Rasząg"
 rok: 2026
-data: ""
+data: "25 czerwca 2026"
 dyscyplina: szosa
 kolejnosc: 8
 zdjecia:
@@ -13,5 +13,6 @@ zdjecia:
 autor_zdjec: ""
 link: "https://naszosie.pl/2026/06/25/mikolaj-legiec-ze-srebrem-mistrzostw-polski-2026-medal-zawsze-cieszy/"
 link_opis: "Artykuł w serwisie naszosie.pl"
-todo: "miejsce, dokładna data, opis 2–3 zdania na podstawie artykułu, autor zdjęcia"
+todo: "zdjęcie z dekoracji, autor zdjęcia"
 ---
+Mikołaj Legieć zdobył srebrny medal mistrzostw Polski juniorów w jeździe indywidualnej na czas w Raszągu – szybszy był tylko Maksymilian Matyasik. To jego drugi z rzędu tytuł wicemistrza Polski w tej konkurencji. W sezonie 2026 Mikołaj wygrał też etap Trophée Centre Morbihan, wyścigu z cyklu Pucharu Narodów.

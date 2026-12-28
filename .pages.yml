@@ -70,6 +70,7 @@ content:
         required: true
         description: "Zaznacz albo przeciągnij wiele zdjęć naraz. Pierwsze zdjęcie jest okładką albumu."
         options:
+          path: assets/img/galeria
           multiple: true
           unique: true
       - name: opisy
@@ -81,6 +82,8 @@ content:
           - name: plik
             label: Zdjęcie
             type: image
+            options:
+              path: assets/img/galeria
           - name: opis
             label: Co widać na zdjęciu
             type: string
@@ -156,6 +159,7 @@ content:
         type: image
         description: "Pierwsze zdjęcie jest główne (dekoracja lub koszulka mistrzowska). Można wybrać zdjęcia z albumów galerii – bez ponownego wgrywania."
         options:
+          path: assets/img/galeria
           multiple: true
           unique: true
       - name: autor_zdjec
@@ -229,6 +233,8 @@ content:
       - name: zdjecie
         label: Zdjęcie (pion 4:5, najlepiej 640×800 px)
         type: image
+        options:
+          path: assets/img/trenerzy
 
   # ---------- MICHAŁ KWIATKOWSKI ----------
   - name: kwiatkowski
@@ -242,6 +248,8 @@ content:
       - name: zdjecie
         label: Duże zdjęcie
         type: image
+        options:
+          path: assets/img/kwiatkowski
       - name: zdjecie_opis
         label: Co widać na zdjęciu
         type: string
@@ -289,6 +297,7 @@ content:
         label: Galeria
         type: image
         options:
+          path: assets/img/kwiatkowski
           multiple: true
           unique: true
       - name: galeria_autor
@@ -303,7 +312,9 @@ content:
     label: Aktualności
     type: collection
     path: _posts
-    filename: "{year}-{month}-{day}-{primary}.md"
+    filename:
+      template: "{year}-{month}-{day}-{primary}.md"
+      field: create   # przy tworzeniu wpisu widać nazwę pliku – datę na początku można zmienić
     view:
       fields: [title, kategoria]
       primary: title
