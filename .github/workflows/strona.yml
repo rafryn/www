@@ -1,0 +1,116 @@
+# Budowa i publikacja strony.
+#
+# 1. Przy każdej zmianie na gałęzi main (także zapisie w panelu Pages CMS) zmniejsza za duże
+#    zdjęcia (dłuższy bok > 2000 px) i usuwa z nich metadane, w tym lokalizację GPS.
+# 2. Gdy w Settings → Pages → Build and deployment → Source wybrano „GitHub Actions”,
+#    buduje stronę z wersjami WebP zdjęć (480/960/1600 px) i ją publikuje.
+#    Dopóki jest tam „Deploy from a branch”, stronę buduje GitHub jak dotychczas (zwykłe JPG).
+name: Strona
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: strona
+  cancel-in-progress: false
+
+jobs:
+  budowa:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # zapis zmniejszonych zdjęć
+      pages: write
+    outputs:
+      tryb: ${{ steps.tryb.outputs.tryb }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sprawdź sposób publikacji (Settings → Pages)
+        id: tryb
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tryb=$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq .build_type 2>/dev/null || true)
+          echo "tryb=${tryb:-brak}" >> "$GITHUB_OUTPUT"
+          if [ "$tryb" != "workflow" ]; then
+            echo "::notice title=Zdjęcia WebP wyłączone::Strona publikuje się z gałęzi (${tryb:-brak danych}). Włącz Settings → Pages → Source: GitHub Actions."
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Zainstaluj Pillow
+        run: pip install --quiet "pillow>=10,<13"
+
+      - name: Zmniejsz za duże zdjęcia i usuń dane GPS
+        run: python3 scripts/obrazy.py repo assets/img
+
+      - name: Zapisz zmniejszone zdjęcia w repozytorium
+        continue-on-error: true
+        run: |
+          if [ -z "$(git status --porcelain -- assets/img)" ]; then echo "Wszystkie zdjęcia mają właściwy rozmiar."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/img
+          git commit --quiet -m "Zdjęcia: zmniejszenie i usunięcie danych GPS (automatycznie)"
+          for proba in 1 2 3; do
+            if git pull --rebase --quiet origin main && git push --quiet origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          echo "::warning::Nie udało się zapisać zmniejszonych zdjęć. Strona i tak dostanie zmniejszone wersje; zapis ponowi się przy następnej zmianie."
+
+      - name: Włącz WebP (tylko na czas budowy)
+        if: steps.tryb.outputs.tryb == 'workflow'
+        run: |
+          sed -i 's/^obrazy_webp: false/obrazy_webp: true/' _config.yml
+          grep -q '^obrazy_webp: true' _config.yml
+
+      - name: Konfiguracja Pages
+        if: steps.tryb.outputs.tryb == 'workflow'
+        uses: actions/configure-pages@v5
+
+      - name: Budowa strony (Jekyll)
+        if: steps.tryb.outputs.tryb == 'workflow'
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      - name: Pamięć podręczna zdjęć WebP
+        if: steps.tryb.outputs.tryb == 'workflow'
+        uses: actions/cache@v4
+        with:
+          path: .cache/obrazy
+          key: obrazy-${{ hashFiles('assets/img/**') }}
+          restore-keys: obrazy-
+
+      - name: Wersje WebP zdjęć
+        if: steps.tryb.outputs.tryb == 'workflow'
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" _site
+          python3 scripts/obrazy.py strona _site .cache/obrazy
+
+      - name: Paczka strony
+        if: steps.tryb.outputs.tryb == 'workflow'
+        uses: actions/upload-pages-artifact@v3
+
+  publikacja:
+    needs: budowa
+    if: needs.budowa.outputs.tryb == 'workflow'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publikacja
+        id: deployment
+        uses: actions/deploy-pages@v4
