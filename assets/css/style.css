@@ -61,7 +61,7 @@ p{margin:0}
 .btn-dark:hover{background:#2c2c2c;color:var(--white)}
 .btn-orange{background:var(--orange);color:var(--ink)}
 .btn-orange:hover{background:#e0530f;color:var(--ink)}
-.btn-line{border-color:var(--ink);font-weight:600}
+.btn-line{border-color:var(--ink);font-weight:600;background:transparent;color:var(--ink)}
 .btn-line:hover{background:var(--ink);color:var(--white)}
 .btn-sm{min-height:44px;padding:10px 20px;font-size:15px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -135,10 +135,10 @@ p{margin:0}
 
 /* ---- trenerzy ---- */
 .person-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;background:var(--soft);border-radius:4px}
-/* Trenerzy: flex + wyśrodkowany ostatni rząd (5 / 3+2 / 2+2+1), stała szerokość kart */
-.grid-coaches{--cols:5;--gap:24px;display:flex;flex-wrap:wrap;justify-content:center;gap:28px var(--gap)}
-.grid-coaches>*{flex:0 0 calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols));min-width:0}
-@media (max-width:900px){.grid-coaches{--cols:3}}
+/* Trenerzy: flex + wyśrodkowany ostatni rząd (6 osób: 6 / 3+3 / 2+2+2), stała szerokość kart */
+.grid-coaches{--cols:6;--gap:24px;display:flex;flex-wrap:wrap;justify-content:center;gap:28px var(--gap)}
+.grid-coaches>*{flex:0 0 calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols));min-width:0;max-width:260px}
+@media (max-width:1179px){.grid-coaches{--cols:3}}
 .coach-name{font-size:17px;line-height:1.3;text-wrap:balance}
 .coach-role{font-size:14px;line-height:1.4;text-wrap:balance}
 @media (max-width:560px){.grid-coaches{--cols:2;--gap:14px}.grid-coaches .stack-sm{gap:6px}.coach-name{font-size:15px}.coach-role{font-size:13px}}
@@ -149,21 +149,20 @@ p{margin:0}
 .board-role{font-size:13px;font-weight:600;color:var(--muted);line-height:1.4}
 .board-name{font-family:Archivo,sans-serif;font-stretch:105%;font-weight:800;font-size:20px;line-height:1.2;letter-spacing:-0.01em}
 
-/* ---- zapisy: informacje + formularz ---- */
+/* ---- zapisy: informacje + zgłoszenie e-mailem ---- */
 .signup{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
 .signup-info{flex:1 1 360px;min-width:0}
 .info-item{padding:20px 0;border-top:1px solid var(--line)}
 .info-item:last-of-type{border-bottom:1px solid var(--line)}
 .info-item h2{margin-bottom:6px}
-.form{flex:1 1 480px;min-width:0;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;gap:18px}
-.form label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
-.form input:not([type=checkbox]),.form select,.form textarea{font:400 16px Inter,sans-serif;padding:13px 14px;min-height:48px;border:1px solid #BDB8B0;border-radius:4px;background:#FBFAF8;color:var(--ink);width:100%}
-.form textarea{resize:vertical;min-height:90px}
-.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(242,96,26,.2);background:var(--white)}
-.form .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:16px}
-.form .check{flex-direction:row;align-items:flex-start;gap:12px;font-weight:400;line-height:1.5;color:var(--text)}
-.form .check input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--orange);flex:none}
-.form-msg{background:#FFF0E6;border:1px solid #F4C9AE;color:#7A2E06;border-radius:4px;padding:14px 16px;font-size:15px;font-weight:600}
+.mail-box{flex:1 1 480px;min-width:0;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;gap:18px}
+.btn-wide{width:100%;min-height:52px;text-align:center}
+.copy-row{display:flex;flex-direction:column;gap:8px}
+.copy-field{display:flex;flex-wrap:wrap;gap:8px}
+.copy-field .btn{flex:0 0 auto}
+.copy-field input{flex:1 1 230px;min-width:0;font:600 16px Inter,sans-serif;padding:12px 14px;min-height:48px;border:1px solid #BDB8B0;border-radius:4px;background:#FBFAF8;color:var(--ink)}
+.copy-field input:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(242,96,26,.2)}
+.copy-msg:empty{display:none}
 .faq details{border-top:1px solid var(--line);padding:18px 0}
 .faq details:last-child{border-bottom:1px solid var(--line)}
 .faq summary{font-weight:700;font-size:17px;cursor:pointer}
@@ -201,4 +200,4 @@ p{margin:0}
 }
 
 /* Telefon i e-mail nie łamią się w środku (np. „+48 / 535…”, „copernicus- / cycling.pl”) */
-a[href^="tel:"],a[href^="mailto:"]{white-space:nowrap}
+a[href^="tel:"],a[href^="mailto:"],.nowrap{white-space:nowrap}

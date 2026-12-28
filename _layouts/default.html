@@ -33,12 +33,13 @@
 </head>
 <body>
   {% if site.wersja_testowa %}
-  <div class="test-bar">Wersja testowa do akceptacji Zarządu · treści w [nawiasach] do uzupełnienia</div>
+  <div class="test-bar">Wersja testowa do akceptacji Zarządu · treści w [nawiasach] i oznaczone TODO do uzupełnienia</div>
   {% endif %}
   {% include header.html %}
   <main id="tresc">
     {{ content }}
   </main>
   {% include footer.html %}
+  <script src="{{ '/assets/js/strona.js' | relative_url }}" defer></script>
 </body>
 </html>
