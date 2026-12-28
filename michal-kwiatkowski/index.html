@@ -1,0 +1,82 @@
+---
+layout: default
+title: Michał Kwiatkowski
+opis: "Michał Kwiatkowski – patron Akademii, mistrz świata elity 2014, zwycięzca Mediolan-San Remo, etapów Tour de France i Amstel Gold Race. Biografia i oś czasu sukcesów."
+---
+{%- assign m = site.data.kwiatkowski -%}
+<section class="wrap" style="padding-top:72px;padding-bottom:40px">
+  <div class="split split-end">
+    <div class="stack">
+      <p class="eyebrow">Patron akademii</p>
+      <h1 class="h h-xxl">Michał Kwiatkowski</h1>
+    </div>
+    <p class="text">{{ m.zapowiedz }}</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <figure style="margin:0">
+    {% include obraz.html src=m.zdjecie alt=m.zdjecie_opis class="photo photo-md" loading="eager" priorytet=true sizes="(max-width:1200px) 100vw, 1152px" %}
+    <figcaption class="credit">Fot. {% include todo.html v=m.zdjecie_autor brak="autor zdjęcia" %}</figcaption>
+  </figure>
+</div>
+
+<section class="band-dark" style="margin-top:40px" aria-labelledby="sukcesy">
+  <div class="wrap" style="padding-top:48px;padding-bottom:56px">
+    <h2 id="sukcesy" class="eyebrow" style="color:#F7A274;margin-bottom:24px">Najważniejsze sukcesy</h2>
+    <div class="grid-4 stats-2">
+      {%- for k in m.kafelki -%}
+      <div class="stat"><span class="stat-num">{{ k.liczba }}</span><span class="stat-text">{{ k.opis }}</span></div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="split split-top">
+    <h2 class="h h-lg">Biografia</h2>
+    <div class="prose">{{ m.biografia | markdownify }}</div>
+  </div>
+</section>
+
+<section class="band-white">
+  <div class="wrap section">
+    <div class="split split-top">
+      <div class="stack sticky-photo">
+        <h2 class="h h-lg">Oś czasu</h2>
+        <p class="text">Najważniejsze wyniki w kategorii juniorów i w elicie.</p>
+      </div>
+      <div class="stack" style="gap:40px">
+        <div>
+          <h3 class="h h-md" style="margin-bottom:20px">Juniorzy</h3>
+          {% include os-czasu.html lista=m.juniorzy %}
+        </div>
+        <div>
+          <h3 class="h h-md" style="margin-bottom:20px">Elita</h3>
+          {% include os-czasu.html lista=m.elita %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2 class="h h-lg" style="margin-bottom:28px">Galeria</h2>
+  <div class="thumbs">
+    {%- for z in m.galeria -%}
+      {%- capture alt -%}Michał Kwiatkowski – zdjęcie {{ forloop.index }} z {{ forloop.length }}{%- endcapture -%}
+      {% include zdjecie-galerii.html src=z alt=alt autor=m.galeria_autor grupa="kwiatkowski" sizes="(max-width:560px) 50vw, 280px" klasa="thumb" %}
+    {%- endfor -%}
+  </div>
+  {%- if m.galeria_autor contains 'TODO' -%}<p class="credit">Fot. <span class="todo">{{ m.galeria_autor }}</span></p>{%- endif -%}
+</section>
+
+<section class="wrap" style="padding-bottom:96px">
+  <div class="title-sponsor">
+    <div class="stack-sm">
+      <span class="h h-md" style="color:var(--white)">Kalendarz startów i wyniki</span>
+      <span class="muted-dark">Aktualne informacje o Michale znajdziesz na stronie jego zespołu.</span>
+    </div>
+    <a class="btn btn-orange" href="{{ m.link_zespol }}" rel="noopener">INEOS Grenadiers<span aria-hidden="true">&nbsp;↗</span></a>
+  </div>
+</section>

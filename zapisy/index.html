@@ -5,7 +5,7 @@ title: Zapisy
 <section class="wrap" style="padding-top:72px;padding-bottom:40px">
   <div class="split split-end">
     <h1 class="h h-xxl">Zapisy na treningi</h1>
-    <p class="text">Wyślij zgłoszenie, a my dobierzemy grupę i zaprosimy na pierwszy trening. Odpowiadamy w ciągu 3 dni roboczych.</p>
+    <p class="text">Napisz do nas, a dobierzemy grupę i zaprosimy na pierwszy trening. Zawsze odpowiemy.</p>
   </div>
 </section>
 
@@ -28,31 +28,24 @@ title: Zapisy
         <h2 class="h h-sm">Co zabrać na pierwszy trening</h2>
         <p class="text" style="font-size:16px">Kask, sprawny rower, strój sportowy i bidon z wodą.</p>
       </div>
-      <img class="photo" style="height:300px;margin-top:32px" src="{{ '/assets/img/grupa-rowery.jpg' | relative_url }}" alt="Młodzi zawodnicy Copernicusa z rowerami przed treningiem" loading="lazy">
+      {% include obraz.html src="/assets/img/grupa-rowery.jpg" alt="Młodzi zawodnicy Copernicusa z rowerami przed treningiem" class="photo" style="height:300px;margin-top:32px" sizes="(max-width:900px) 100vw, 560px" %}
     </div>
 
-    <form class="form" id="zgloszenie" aria-labelledby="form-title" novalidate>
-      <h2 id="form-title" class="h" style="font-size:28px">Formularz zgłoszenia</h2>
-      <label>Imię i nazwisko dziecka<input type="text" name="dziecko" autocomplete="off" required></label>
-      <div class="two">
-        <label>Data urodzenia<input type="date" name="data_urodzenia" required></label>
-        <label>Dyscyplina
-          <select name="dyscyplina"><option>Jeszcze nie wiem</option><option>Szosa</option><option>Tor</option><option>Przełaj / MTB</option></select>
-        </label>
+    <div class="mail-box" id="zgloszenie">
+      <h2 class="h" style="font-size:28px">Zgłoś dziecko <span class="nowrap">e-mailem</span></h2>
+      <p class="text">Napisz na <a href="mailto:{{ site.kontakt.email }}?subject=Nab%C3%B3r"><b>{{ site.kontakt.email }}</b></a>, w tytule wpisz <b>Nabór</b>. Zawsze odpowiadamy i przekazujemy kontakt do odpowiedniego trenera.</p>
+      <a class="btn btn-dark btn-wide" href="mailto:{{ site.kontakt.email }}?subject=Nab%C3%B3r">Napisz e-mail z tytułem „Nabór”</a>
+      <div class="copy-row">
+        <span class="meta">Albo skopiuj adres do swojej poczty:</span>
+        <div class="copy-field">
+          <input type="text" id="adres-email" value="{{ site.kontakt.email }}" readonly aria-label="Adres e-mail klubu do skopiowania">
+          <button type="button" class="btn btn-line btn-sm" data-kopiuj="adres-email" hidden>Kopiuj</button>
+        </div>
+        <span class="copy-msg meta" role="status" aria-live="polite"></span>
       </div>
-      <label>Imię i nazwisko rodzica lub opiekuna<input type="text" name="opiekun" autocomplete="name" required></label>
-      <div class="two">
-        <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
-        <label>Telefon<input type="tel" name="telefon" autocomplete="tel" required></label>
-      </div>
-      <label>Uwagi (opcjonalnie)<textarea name="uwagi" rows="3"></textarea></label>
-      <label class="check"><input type="checkbox" required>Jestem rodzicem lub opiekunem prawnym dziecka.</label>
-      <label class="check"><input type="checkbox" required><span>Zapoznałem(-am) się z <a href="#rodo">informacją o przetwarzaniu danych</a>.</span></label>
-      <button type="submit" class="btn btn-dark" style="min-height:52px">Wyślij zgłoszenie</button>
-      <p class="form-msg" id="form-msg" role="status" hidden></p>
-      <p class="meta">Po wysłaniu dostaniesz e-mail z numerem zgłoszenia. O zdrowie i badania lekarskie zapytamy dopiero przy przyjęciu.</p>
-      <p class="meta">Masz pytania przed zapisem? Zadzwoń: <a href="tel:{{ site.kontakt.telefon | remove: ' ' }}">{{ site.kontakt.telefon }}</a> lub napisz: <a href="mailto:{{ site.kontakt.email }}?subject=Pytanie%20o%20zapisy">{{ site.kontakt.email }}</a>.</p>
-    </form>
+      <p class="meta">W wiadomości podaj imię i nazwisko dziecka, datę urodzenia, dyscyplinę (jeśli już wiesz) i numer telefonu do rodzica.</p>
+      <p class="meta">Wolisz porozmawiać? Zadzwoń: <a href="tel:{{ site.kontakt.telefon | remove: ' ' }}">{{ site.kontakt.telefon }}</a>.</p>
+    </div>
   </div>
 </section>
 
@@ -70,11 +63,11 @@ title: Zapisy
   <h2 class="h h-md" style="margin-bottom:16px">Informacja o przetwarzaniu danych osobowych</h2>
   <div class="rodo">
     <p><b>Administrator:</b> Uczniowski Klub Sportowy Copernicus Toruń, {{ site.kontakt.adres }}, e‑mail: <a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a>, tel. <a href="tel:{{ site.kontakt.telefon | remove: ' ' }}">{{ site.kontakt.telefon }}</a>.</p>
-    <p><b>Cel i podstawa:</b> rozpatrzenie zgłoszenia i kontakt w sprawie treningu – działania na żądanie osoby przed przystąpieniem do klubu (art. 6 ust. 1 lit. b RODO) oraz prawnie uzasadniony interes klubu w prowadzeniu naboru (art. 6 ust. 1 lit. f RODO).</p>
-    <p><b>Okres przechowywania:</b> do zakończenia naboru, nie dłużej niż 12 miesięcy od zgłoszenia; w razie przyjęcia – zgodnie z zasadami członkostwa.</p>
-    <p><b>Prawa:</b> dostęp do danych, sprostowanie, usunięcie, ograniczenie przetwarzania, sprzeciw, skarga do Prezesa UODO. Wnioski w sprawie danych prosimy kierować na adres <a href="mailto:{{ site.kontakt.email }}?subject=Dane%20osobowe">{{ site.kontakt.email }}</a>. Podanie danych jest dobrowolne, ale niezbędne do rozpatrzenia zgłoszenia.</p>
+    <p><b>Cel i podstawa:</b> odpowiedź na wiadomość w sprawie naboru i kontakt w sprawie treningu – działania na żądanie osoby przed przystąpieniem do klubu (art. 6 ust. 1 lit. b RODO) oraz prawnie uzasadniony interes klubu w prowadzeniu naboru (art. 6 ust. 1 lit. f RODO).</p>
+    <p><b>Odbiorcy:</b> wiadomość przekazujemy trenerowi właściwej grupy treningowej. Dane mogą być przetwarzane przez dostawcę poczty elektronicznej klubu.</p>
+    <p><b>Okres przechowywania:</b> do zakończenia naboru, nie dłużej niż 12 miesięcy od otrzymania wiadomości; w razie przyjęcia – zgodnie z zasadami członkostwa.</p>
+    <p><b>Prawa:</b> dostęp do danych, sprostowanie, usunięcie, ograniczenie przetwarzania, sprzeciw, skarga do Prezesa UODO. Wnioski w sprawie danych prosimy kierować na adres <a href="mailto:{{ site.kontakt.email }}?subject=Dane%20osobowe">{{ site.kontakt.email }}</a>. Podanie danych jest dobrowolne, ale niezbędne do odpowiedzi na wiadomość.</p>
     <p class="note">Projekt treści – do zatwierdzenia przez Zarząd.</p>
   </div>
 </section>
 
-<script src="{{ '/assets/js/formularz.js' | relative_url }}"></script>

@@ -1,0 +1,12 @@
+{%- assign _o = include.o -%}
+<li class="win">
+  <a href="{{ _o.url | relative_url }}">
+    {% include obraz.html src=_o.zdjecia.first alt="" class="win-photo" sizes="132px" %}
+    <span class="win-body">
+      <span class="medal medal-{{ _o.medal }}">{% include medal.html m=_o.medal %} · {% if _o.rok and _o.rok != '' %}{{ _o.rok }}{% else %}TODO: rok{% endif %}</span>
+      <span class="win-name">{{ _o.zawodnicy }}</span>
+      <span class="win-title">{{ _o.tytul }}</span>
+      <span class="win-event">{{ _o.impreza }}{% if _o.miejsce and _o.miejsce != '' %}, {{ _o.miejsce }}{% endif %}</span>
+    </span>
+  </a>
+</li>

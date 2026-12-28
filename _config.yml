@@ -32,8 +32,37 @@ permalink: /aktualnosci/:year/:month/:title/
 timezone: Europe/Warsaw
 markdown: kramdown
 
+# Treści edytowane w panelu (Pages CMS, plik .pages.yml):
+# albumy galerii, osiągnięcia i opisy dyscyplin – każdy wpis to osobny plik w folderze z „_”.
+collections:
+  albumy:
+    output: true
+    permalink: /galeria/:path/
+  osiagniecia:
+    output: true
+    permalink: /osiagniecia/:path/
+  dyscypliny:
+    output: true
+    permalink: /dyscypliny/:path/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: albumy }
+    values: { layout: album }
+  - scope: { path: "", type: osiagniecia }
+    values: { layout: osiagniecie, menu: /o-klubie/ }
+  - scope: { path: "", type: dyscypliny }
+    values: { layout: dyscyplina, menu: /o-klubie/ }
+
+# Zdjęcia WebP w kilku rozmiarach (mniejsze pliki, szybsza strona).
+# Włącza się samo podczas budowy w GitHub Actions (.github/workflows/strona.yml),
+# które też tworzy pliki WebP. Tutaj zostaje false – bez Actions strona używa zwykłych JPG.
+obrazy_webp: false
+
 exclude:
   - README.md
   - docs/
+  - scripts/
   - Gemfile
   - Gemfile.lock

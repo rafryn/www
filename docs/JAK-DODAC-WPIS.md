@@ -1,9 +1,20 @@
 # Jak dodać aktualność (ok. 10 minut)
 
-## Sposób 1 – przez Claude (najprościej)
+## Sposób 1 – panel treści (zalecany)
+1. Wejdź na **https://app.pagescms.org/github/rafryn/www** → **Aktualności** → dodaj nowy wpis.
+2. Wpisz tytuł, wybierz kategorię, dodaj zdjęcie i jego opis („co widać na zdjęciu”), napisz treść.
+   Pierwszy akapit pokaże się jako zapowiedź na liście aktualności.
+3. Przy pierwszym zapisie panel pokaże **nazwę pliku**, np. `2026-12-29-tytul-wpisu.md`.
+   Data na początku nazwy to data wpisu na stronie – dla relacji sprzed kilku dni zmień ją
+   na właściwą (format RRRR-MM-DD).
+4. **Zapisz** – wpis będzie na stronie po 2–3 minutach.
+
+Instrukcja pierwszego uruchomienia panelu: `docs/PANEL-TRESCI.md`.
+
+## Sposób 2 – przez Claude
 Wklej w rozmowie z Claude tytuł, tekst i zdjęcie. Claude przygotuje wpis jako propozycję zmian, a Ty klikasz **Merge** na GitHubie.
 
-## Sposób 2 – samodzielnie na GitHubie
+## Sposób 3 – samodzielnie na GitHubie
 1. **Zdjęcie:** wejdź do folderu `assets/img` → **Add file → Upload files** → wgraj zdjęcie.
    Nazwa bez spacji i polskich znaków, np. `mistrzostwa-polski-2026.jpg`. Najlepiej ok. 1400 px szerokości.
 2. **Wpis:** wejdź do folderu `_posts` → **Add file → Create new file**.

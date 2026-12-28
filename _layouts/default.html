@@ -2,9 +2,21 @@
 <html lang="pl">
 <head>
   <meta charset="utf-8">
+  <script>document.documentElement.className += " js";</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title and page.url != "/" %}{{ page.title }} – {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ page.opis | default: site.description }}">
+  {%- comment -%} Tytuł i opis dla Google: osiągnięcia i albumy mają własne pola (zawodnicy, tytul, title) {%- endcomment -%}
+  {%- if page.collection == 'osiagniecia' -%}
+    {%- capture _tytul -%}{{ page.zawodnicy }}: {{ page.tytul }}{%- endcapture -%}
+    {%- capture _opis -%}{{ page.zawodnicy }} – {{ page.tytul }}. {{ page.impreza }}{% if page.miejsce and page.miejsce != '' %}, {{ page.miejsce }}{% endif %}{% if page.rok and page.rok != '' %} {{ page.rok }}{% endif %}. UKS Copernicus Toruń.{%- endcapture -%}
+  {%- elsif page.collection == 'albumy' -%}
+    {%- assign _tytul = page.title -%}
+    {%- capture _opis -%}Zdjęcia: {{ page.title }}. Galeria UKS Copernicus Toruń – Akademia Michała Kwiatkowskiego.{%- endcapture -%}
+  {%- else -%}
+    {%- assign _tytul = page.title -%}
+    {%- assign _opis = page.opis | default: site.description -%}
+  {%- endif %}
+  <title>{% if _tytul and _tytul != '' and page.url != "/" %}{{ _tytul }} – {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ _opis | strip_newlines | escape }}">
   {% if site.wersja_testowa %}<meta name="robots" content="noindex, nofollow">{% endif %}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,12 +45,13 @@
 </head>
 <body>
   {% if site.wersja_testowa %}
-  <div class="test-bar">Wersja testowa do akceptacji Zarządu · treści w [nawiasach] do uzupełnienia</div>
+  <div class="test-bar">Wersja testowa do akceptacji Zarządu · treści w [nawiasach] i oznaczone TODO do uzupełnienia</div>
   {% endif %}
   {% include header.html %}
   <main id="tresc">
     {{ content }}
   </main>
   {% include footer.html %}
+  <script src="{{ '/assets/js/strona.js' | relative_url }}" defer></script>
 </body>
 </html>

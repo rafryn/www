@@ -6,7 +6,7 @@ title: Strona główna
   <div class="split">
     <div class="stack">
       <p class="eyebrow">UKS Copernicus Toruń · od 2013 roku</p>
-      <h1 class="h h-xxl">Kolarstwo dla dzieci i młodzieży w Toruniu.</h1>
+      <h1 class="h h-xxl">Kolarstwo dla dzieci i młodzieży w Toruniu</h1>
       <p class="lead">Szosa, tor, przełaj i MTB. Przyjmujemy od 10. roku życia i prowadzimy zawodników aż do kategorii młodzieżowca.</p>
       <div class="btns" style="margin-top:8px">
         <a class="btn btn-dark" href="{{ '/zapisy/' | relative_url }}">Zapisz dziecko na trening</a>
@@ -14,7 +14,7 @@ title: Strona główna
       </div>
     </div>
     <figure style="margin:0">
-      <img class="photo photo-hero" src="{{ '/assets/img/meta-radosc.jpg' | relative_url }}" alt="Zawodniczka Copernicusa cieszy się na mecie z rozłożonymi rękami">
+      {% include obraz.html src="/assets/img/meta-radosc.jpg" alt="Zawodniczka Copernicusa cieszy się na mecie z rozłożonymi rękami" class="photo photo-hero" loading="eager" priorytet=true sizes="(max-width:800px) 100vw, 552px" %}
     </figure>
   </div>
 </section>
@@ -30,7 +30,7 @@ title: Strona główna
 
 <section class="wrap section">
   <div class="split">
-    <img class="photo photo-md" src="{{ '/assets/img/szkoly-start.jpg' | relative_url }}" alt="Kilkaset dzieci pod bramą startową Copernicus podczas szkolnych zawodów" loading="lazy">
+    {% include obraz.html src="/assets/img/szkoly-start.jpg" alt="Kilkaset dzieci pod bramą startową Copernicus podczas szkolnych zawodów" class="photo photo-md" sizes="(max-width:800px) 100vw, 552px" %}
     <div class="stack">
       <h2 class="h h-lg">Od szkolnego wyścigu do reprezentacji Polski</h2>
       <p class="text">Co roku, wspólnie z Gminą Miasta Toruń, organizujemy Mistrzostwa Torunia w kolarstwie dla szkół podstawowych – na starcie staje około 200 dzieci. Odwiedzamy też szkoły w powiecie toruńskim. Najlepsi z naszych wychowanków ścigają się dziś w zespołach zawodowych.</p>
@@ -66,11 +66,11 @@ title: Strona główna
   <div class="cta split">
     <div class="stack">
       <h2 class="h h-xl">Chcesz spróbować?</h2>
-      <p style="font-size:17px">Pierwszy trening jest bez zobowiązań. Odpowiadamy na zgłoszenia w ciągu 3 dni roboczych.</p>
+      <p style="font-size:17px">Pierwszy trening jest bez zobowiązań. Napisz – zawsze odpowiemy.</p>
       <a class="btn btn-dark" style="align-self:flex-start" href="{{ '/zapisy/' | relative_url }}">Przejdź do zapisów</a>
     </div>
     <ol class="steps">
-      <li><span class="num">1</span><span><b>Wypełnij formularz</b> – zajmuje ok. 3 minuty.</span></li>
+      <li><span class="num">1</span><span><b>Napisz e-mail</b> – w tytule wpisz „Nabór”.</span></li>
       <li><span class="num">2</span><span><b>Dobierzemy grupę</b> do wieku i doświadczenia.</span></li>
       <li><span class="num">3</span><span><b>Przyjdź na trening</b> – termin i miejsce dostaniesz e-mailem.</span></li>
     </ol>

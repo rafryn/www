@@ -1,0 +1,10 @@
+# Kategorie albumów w galerii. „id” musi być takie samo jak w panelu (.pages.yml)
+# i jak nazwa pliku dyscypliny w folderze _dyscypliny (szosa.md, tor.md, przelaj-mtb.md).
+- id: szosa
+  nazwa: Szosa
+- id: tor
+  nazwa: Tor
+- id: przelaj-mtb
+  nazwa: Przełaj i MTB
+- id: klub
+  nazwa: Z życia klubu

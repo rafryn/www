@@ -1,5 +1,5 @@
 # Trenerzy – kolejność = kolejność na stronie (O klubie → Trenerzy)
-# Porządek wg grup wiekowych: Żak → Młodzik → Junior młodszy → Junior.
+# Porządek wg grup wiekowych: Żak → Młodzik → Junior młodszy → Junior, na końcu trener kobiet.
 # Zdjęcia: assets/img/trenerzy/, kadr 4:5 (640×800 px, ~50–65 KB).
 # Opis zawsze w formacie: "Trener grupy <grupa>".
 - imie: Andrzej Kiejnowski
@@ -17,3 +17,6 @@
 - imie: Błażej Janiaczyk
   funkcja: Trener grupy Junior
   zdjecie: /assets/img/trenerzy/blazej-janiaczyk.jpg
+- imie: Piotr Wojciechowski
+  funkcja: Trener kobiet
+  zdjecie: /assets/img/trenerzy/TODO-piotr-wojciechowski.jpg   # TODO: podmienić na prawdziwe zdjęcie (4:5, min. 640×800 px)

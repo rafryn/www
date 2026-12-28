@@ -1,0 +1,10 @@
+{%- comment -%} Oś czasu pogrupowana po latach. Użycie: {% include os-czasu.html lista=site.data.kwiatkowski.elita %} {%- endcomment -%}
+{%- assign _lata = include.lista | group_by: 'rok' -%}
+<ol class="timeline">
+  {%- for r in _lata -%}
+  <li>
+    <span class="tl-year">{{ r.name }}</span>
+    <ul class="tl-items">{% for i in r.items %}<li>{{ i.opis }}</li>{% endfor %}</ul>
+  </li>
+  {%- endfor -%}
+</ol>

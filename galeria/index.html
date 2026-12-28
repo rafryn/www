@@ -1,0 +1,28 @@
+---
+layout: default
+title: Galeria
+opis: "Zdjęcia z zawodów, treningów i życia klubu: szosa, tor, przełaj i MTB."
+---
+{%- assign albumy = site.albumy | sort: 'date' | reverse -%}
+<section class="wrap" style="padding-top:72px;padding-bottom:32px">
+  <div class="split split-end">
+    <h1 class="h h-xxl">Galeria</h1>
+    <p class="text">Zdjęcia z zawodów, treningów i życia klubu. Wybierz dyscyplinę albo otwórz album.</p>
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom:96px">
+  <div class="filters" data-filtr role="group" aria-label="Pokaż albumy z dyscypliny" hidden>
+    <button type="button" class="filter-btn" data-d="wszystkie" aria-pressed="true">Wszystkie</button>
+    {%- for k in site.data.kategorie %}
+    <button type="button" class="filter-btn" data-d="{{ k.id }}" aria-pressed="false">{{ k.nazwa }}</button>
+    {%- endfor %}
+  </div>
+  <p class="meta filter-status" data-filtr-status aria-live="polite"></p>
+  <div class="albums">
+    {%- for a in albumy %}
+      {% include karta-albumu.html album=a %}
+    {%- endfor %}
+  </div>
+  <p class="empty-note" data-filtr-pusto hidden>W tej kategorii nie ma jeszcze albumów.</p>
+</section>

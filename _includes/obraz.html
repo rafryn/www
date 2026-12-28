@@ -1,0 +1,22 @@
+{%- comment -%}
+  Zdjęcie z automatycznym WebP i ładowaniem w miarę przewijania.
+  Użycie: {% include obraz.html src="/assets/img/x.jpg" alt="Opis" class="photo" sizes="(max-width:800px) 100vw, 552px" %}
+  Opcje: style, width, height, loading="eager" (zdjęcia na samej górze strony), priorytet=true.
+  Gdy site.obrazy_webp = true (budowa w GitHub Actions), przeglądarka dostaje WebP 480/960/1600 px,
+  a starsze przeglądarki – JPG. Pliki WebP tworzy scripts/obrazy.py.
+{%- endcomment -%}
+{%- assign _src = include.src | default: '' -%}
+{%- assign _ext = _src | split: '.' | last | downcase -%}
+{%- assign _webp = false -%}
+{%- if site.obrazy_webp and _src contains '/assets/img/' -%}
+  {%- unless _src contains '/assets/img/logo/' or _src contains '/assets/img/partnerzy/' -%}
+    {%- if _ext == 'jpg' or _ext == 'jpeg' or _ext == 'png' -%}{%- assign _webp = true -%}{%- endif -%}
+  {%- endunless -%}
+{%- endif -%}
+{%- if _webp -%}
+  {%- assign _n = _src | size | minus: _ext.size | minus: 1 -%}
+  {%- assign _base = _src | slice: 0, _n | relative_url -%}
+<picture><source type="image/webp" srcset="{{ _base }}-480.webp 480w, {{ _base }}-960.webp 960w, {{ _base }}-1600.webp 1600w" sizes="{{ include.sizes | default: '100vw' }}">
+{%- endif -%}
+<img src="{{ _src | relative_url }}" alt="{{ include.alt | escape }}"{% if include.class %} class="{{ include.class }}"{% endif %}{% if include.style %} style="{{ include.style }}"{% endif %}{% if include.width %} width="{{ include.width }}" height="{{ include.height }}"{% endif %} loading="{{ include.loading | default: 'lazy' }}" decoding="async"{% if include.priorytet %} fetchpriority="high"{% endif %}>
+{%- if _webp -%}</picture>{%- endif -%}

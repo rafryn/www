@@ -1,0 +1,41 @@
+---
+layout: default
+---
+{%- assign kat = site.data.kategorie | where: 'id', page.dyscyplina | first -%}
+{%- assign opis = content | strip -%}
+<section class="wrap" style="padding-top:56px;padding-bottom:32px">
+  <a class="back" href="{{ '/galeria/' | relative_url }}?d={{ page.dyscyplina }}">← Galeria{% if kat %}: {{ kat.nazwa }}{% endif %}</a>
+  <p class="tag">{{ kat.nazwa | default: page.dyscyplina }}</p>
+  <h1 class="h h-xl" style="margin-top:8px">{{ page.title }}</h1>
+  <p class="meta" style="margin-top:14px;font-size:15px">
+    {% if page.data_do_uzupelnienia %}<span class="todo">TODO: data</span>{% else %}{% include data.html d=page.date %}{% endif %}{% if page.miejsce %} · {{ page.miejsce }}{% endif %}
+    · {% include liczba.html n=page.zdjecia.size jeden="zdjęcie" kilka="zdjęcia" wiele="zdjęć" %}
+    · Fot. {% include todo.html v=page.autor brak="autor zdjęć" %}
+  </p>
+  {% if opis != '' %}<div class="prose" style="margin-top:20px;max-width:720px">{{ content }}</div>{% endif %}
+</section>
+
+<section class="wrap" style="padding-bottom:64px">
+  <h2 class="sr-only">Zdjęcia</h2>
+  <div class="thumbs">
+    {%- for z in page.zdjecia -%}
+      {%- assign o = '' -%}
+      {%- for x in page.opisy -%}{%- if x.plik == z -%}{%- assign o = x.opis -%}{%- endif -%}{%- endfor -%}
+      {%- capture alt -%}{% if o != '' %}{{ o }}{% else %}{{ page.title }} – zdjęcie {{ forloop.index }} z {{ forloop.length }}{% endif %}{%- endcapture -%}
+      {% include zdjecie-galerii.html src=z alt=alt podpis=alt autor=page.autor grupa="album" sizes="(max-width:560px) 50vw, 280px" klasa="thumb" %}
+    {%- endfor -%}
+  </div>
+</section>
+
+{%- comment -%} Osiągnięcia, które używają zdjęć z tego albumu {%- endcomment -%}
+{%- assign zwiazane = '' -%}
+{%- for o in site.osiagniecia -%}{%- for z in o.zdjecia -%}{%- if page.zdjecia contains z -%}{%- unless zwiazane contains o.url -%}{%- assign zwiazane = zwiazane | append: o.url | append: ' ' -%}{%- endunless -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
+{%- if zwiazane != '' -%}
+<section class="wrap" style="padding-bottom:96px">
+  <h2 class="h h-md" style="margin-bottom:16px">Osiągnięcia z tego albumu</h2>
+  <ul class="wins" style="max-width:820px">
+    {%- assign wszystkie = site.osiagniecia | sort: 'kolejnosc' -%}
+    {%- for o in wszystkie -%}{%- if zwiazane contains o.url -%}{% include karta-osiagniecia.html o=o %}{%- endif -%}{%- endfor -%}
+  </ul>
+</section>
+{%- endif -%}

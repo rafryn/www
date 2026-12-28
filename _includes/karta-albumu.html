@@ -1,0 +1,10 @@
+{%- assign _a = include.album -%}
+{%- assign _kat = site.data.kategorie | where: 'id', _a.dyscyplina | first -%}
+<article class="album-card" data-dyscyplina="{{ _a.dyscyplina }}">
+  <a href="{{ _a.url | relative_url }}">
+    {% include obraz.html src=_a.zdjecia.first alt="" class="album-cover" sizes="(max-width:640px) 100vw, 380px" %}
+    <span class="tag">{{ _kat.nazwa | default: _a.dyscyplina }}</span>
+    <span class="album-title">{{ _a.title }}</span>
+    <span class="meta">{% if _a.data_do_uzupelnienia %}TODO: data{% else %}{% include data.html d=_a.date %}{% endif %}{% if _a.miejsce %} · {{ _a.miejsce }}{% endif %} · {% include liczba.html n=_a.zdjecia.size jeden="zdjęcie" kilka="zdjęcia" wiele="zdjęć" %}</span>
+  </a>
+</article>

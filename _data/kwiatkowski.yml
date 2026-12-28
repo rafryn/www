@@ -1,0 +1,64 @@
+# Strona „Michał Kwiatkowski” (/michal-kwiatkowski/) – edytowana w panelu treści.
+zapowiedz: "Mistrz świata, wielokrotny mistrz Polski i drużynowy mistrz świata. Wychowanek toruńskiego kolarstwa, który dał akademii swoje nazwisko."
+zdjecie: /assets/img/kwiatkowski/TODO-kwiatkowski-glowne.jpg
+zdjecie_opis: "TODO: zdjęcie Michała Kwiatkowskiego"
+zdjecie_autor: "TODO: autor zdjęcia"
+biografia: |
+  Michał Kwiatkowski pochodzi z miejscowości Działyń koło Golubia-Dobrzynia. Jest wychowankiem SMS Toruń oraz TKK Pacific. Pierwsze sukcesy odniósł w 2007 roku, a rok później w Kapsztadzie (RPA) został mistrzem świata juniorów w jeździe na czas. Dziś jest jednym z najbardziej utytułowanych polskich kolarzy.
+
+  „Kwiato” jest rozpoznawalny wśród kibiców kolarstwa i sportu w całej Polsce. Wspiera Tour de Pologne, we współpracy z Czesławem Langiem, oraz inne ważne imprezy kolarskie.
+kafelki:
+  - liczba: "2014"
+    opis: "Mistrz świata elity"
+  - liczba: "2017"
+    opis: "Mediolan-San Remo"
+  - liczba: "2"
+    opis: "wygrane etapy Tour de France"
+  - liczba: "2"
+    opis: "zwycięstwa w Amstel Gold Race"
+juniorzy:
+  - rok: 2007
+    opis: "Mistrz Europy w wyścigu ze startu wspólnego"
+  - rok: 2007
+    opis: "Wicemistrz Europy w jeździe indywidualnej na czas"
+  - rok: 2007
+    opis: "Zwycięstwo w Wyścigu Pokoju juniorów i w wyścigu o Puchar Prezydenta Miasta Grudziądza"
+  - rok: 2007
+    opis: "Mistrz Polski ze startu wspólnego, wicemistrz w wyścigu górskim, brąz w jeździe indywidualnej na czas"
+  - rok: 2008
+    opis: "Mistrz świata w jeździe na czas, Kapsztad"
+elita:
+  - rok: 2013
+    opis: "Mistrz świata w drużynowej jeździe na czas (Omega Pharma-Quick Step), Florencja"
+  - rok: 2013
+    opis: "11. miejsce w Tour de France, 3. w klasyfikacji młodzieżowej"
+  - rok: 2013
+    opis: "Mistrz Polski ze startu wspólnego"
+  - rok: 2014
+    opis: "Mistrz świata ze startu wspólnego, Ponferrada"
+  - rok: 2014
+    opis: "Strade Bianche, Volta ao Algarve, mistrz Polski w jeździe na czas"
+  - rok: 2015
+    opis: "Amstel Gold Race"
+  - rok: 2016
+    opis: "E3 Harelbeke"
+  - rok: 2017
+    opis: "Mediolan-San Remo, Strade Bianche, Clásica San Sebastián, mistrz Polski w jeździe na czas"
+  - rok: 2018
+    opis: "Tirreno-Adriatico, Tour de Pologne, Volta ao Algarve, mistrz Polski ze startu wspólnego"
+  - rok: 2020
+    opis: "18. etap Tour de France, Méribel – La Roche-sur-Foron"
+  - rok: 2022
+    opis: "Amstel Gold Race"
+  - rok: 2023
+    opis: "13. etap Tour de France (Grand Colombier), mistrz Polski w jeździe na czas"
+  - rok: 2025
+    opis: "Clásica Jaén"
+  - rok: 2026
+    opis: "Mistrz Polski w jeździe na czas, czwarty tytuł w karierze"
+galeria:
+  - /assets/img/kwiatkowski/TODO-kwiatkowski-galeria-1.jpg
+  - /assets/img/kwiatkowski/TODO-kwiatkowski-galeria-2.jpg
+  - /assets/img/kwiatkowski/TODO-kwiatkowski-galeria-3.jpg
+galeria_autor: "TODO: autor zdjęć"
+link_zespol: "https://www.ineosgrenadiers.com"

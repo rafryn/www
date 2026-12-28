@@ -1,0 +1,11 @@
+{%- comment -%}
+  Miniatura, która po kliknięciu powiększa zdjęcie (assets/js/strona.js).
+  Użycie: {% include zdjecie-galerii.html src=... alt=... podpis=... autor=... grupa="album" sizes=... %}
+  Bez JavaScriptu link otwiera po prostu pełne zdjęcie.
+{%- endcomment -%}
+{%- assign _src = include.src -%}
+{%- assign _ext = _src | split: '.' | last -%}
+{%- assign _n = _src | size | minus: _ext.size | minus: 1 -%}
+<a class="lb-link" href="{{ _src | relative_url }}" data-lb="{{ include.grupa | default: 'galeria' }}"{% if site.obrazy_webp %} data-full="{{ _src | slice: 0, _n | append: '-1600.webp' | relative_url }}"{% endif %} data-podpis="{{ include.podpis | default: include.alt | escape }}"{% if include.autor and include.autor != '' %} data-autor="{{ include.autor | escape }}"{% endif %} aria-label="Powiększ zdjęcie: {{ include.alt | escape }}">
+  {%- include obraz.html src=_src alt=include.alt class=include.klasa sizes=include.sizes loading=include.loading -%}
+</a>
