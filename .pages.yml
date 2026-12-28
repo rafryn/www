@@ -1,0 +1,340 @@
+# Panel treści – Pages CMS (https://app.pagescms.org).
+# Instrukcja dla Zarządu: docs/PANEL-TRESCI.md, dodawanie albumu: docs/JAK-DODAC-ALBUM.md.
+# Każde „Zapisz” w panelu to zmiana w repozytorium; strona odświeża się po ok. 2 minutach.
+
+settings:
+  content:
+    merge: true   # pola, których nie ma w panelu (np. kolejność dyscyplin), zostają w plikach
+
+media:
+  - name: zdjecia
+    label: Zdjęcia
+    input: assets/img
+    output: /assets/img
+    extensions: [jpg, jpeg, png, webp]
+    rename: random   # losowe nazwy plików – dwa zdjęcia „IMG_1234.jpg” z różnych telefonów nie nadpiszą się
+    maxsize: 5MB
+
+content:
+  # ---------- GALERIA ----------
+  - name: albumy
+    label: Galeria – albumy
+    type: collection
+    path: _albumy
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, dyscyplina]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Nazwa wydarzenia
+        type: string
+        required: true
+        description: "Np. Mistrzostwa Polski juniorów na torze, Pruszków 2027"
+      - name: date
+        label: Data wydarzenia
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: data_do_uzupelnienia
+        label: Data do sprawdzenia
+        type: boolean
+        description: "Zaznaczone = na stronie zamiast daty widać „TODO: data”. Odznacz, gdy data jest pewna."
+      - name: dyscyplina
+        label: Dyscyplina
+        type: select
+        required: true
+        options:
+          values:
+            - { value: szosa, label: Szosa }
+            - { value: tor, label: Tor }
+            - { value: przelaj-mtb, label: Przełaj i MTB }
+            - { value: klub, label: Z życia klubu }
+      - name: miejsce
+        label: Miejsce
+        type: string
+        description: "Miasto, a za granicą także kraj, np. Kigali (Rwanda). Można zostawić puste."
+      - name: autor
+        label: Autor zdjęć
+        type: string
+        required: true
+        description: "Imię i nazwisko fotografa – pokazuje się pod każdym zdjęciem."
+      - name: zdjecia
+        label: Zdjęcia
+        type: image
+        required: true
+        description: "Zaznacz albo przeciągnij wiele zdjęć naraz. Pierwsze zdjęcie jest okładką albumu."
+        options:
+          multiple: true
+          unique: true
+      - name: opisy
+        label: Opisy wybranych zdjęć (opcjonalnie)
+        type: object
+        list: true
+        description: "Opis pomaga osobom niewidomym i pokazuje się w powiększeniu. Bez opisu strona użyje nazwy albumu."
+        fields:
+          - name: plik
+            label: Zdjęcie
+            type: image
+          - name: opis
+            label: Co widać na zdjęciu
+            type: string
+      - name: body
+        label: Opis albumu (opcjonalnie)
+        type: rich-text
+
+  # ---------- OSIĄGNIĘCIA (O klubie → Najważniejsze osiągnięcia) ----------
+  - name: osiagniecia
+    label: Osiągnięcia
+    type: collection
+    path: _osiagniecia
+    filename:
+      template: "{primary}.md"
+      field: create
+    view:
+      fields: [zawodnicy, tytul, rok, kolejnosc]
+      primary: tytul
+      sort: [kolejnosc, rok]
+      default:
+        sort: kolejnosc
+        order: asc
+    fields:
+      - name: zawodnicy
+        label: Zawodnik lub zawodnicy
+        type: string
+        required: true
+        description: "Kilka osób oddziel przecinkami."
+      - name: tytul
+        label: Osiągnięcie
+        type: string
+        required: true
+        description: "Np. Mistrzyni świata juniorek w jeździe indywidualnej na czas"
+      - name: medal
+        label: Medal
+        type: select
+        required: true
+        options:
+          values:
+            - { value: zloto, label: Złoto }
+            - { value: srebro, label: Srebro }
+            - { value: braz, label: Brąz }
+      - name: impreza
+        label: Impreza
+        type: string
+        required: true
+        description: "Np. Mistrzostwa Europy do lat 19"
+      - name: miejsce
+        label: Miejsce
+        type: string
+      - name: rok
+        label: Rok
+        type: number
+      - name: data
+        label: Dokładna data
+        type: string
+        description: "Np. 24 września 2026 albo 12–14 września 2026."
+      - name: dyscyplina
+        label: Dyscyplina
+        type: select
+        required: true
+        options:
+          values:
+            - { value: szosa, label: Szosa }
+            - { value: tor, label: Tor }
+            - { value: przelaj-mtb, label: Przełaj i MTB }
+      - name: kolejnosc
+        label: Kolejność na liście
+        type: number
+        description: "1 = na samej górze. Puste pole = na górze listy."
+      - name: zdjecia
+        label: Zdjęcia
+        type: image
+        description: "Pierwsze zdjęcie jest główne (dekoracja lub koszulka mistrzowska). Można wybrać zdjęcia z albumów galerii – bez ponownego wgrywania."
+        options:
+          multiple: true
+          unique: true
+      - name: autor_zdjec
+        label: Autor zdjęć
+        type: string
+        description: "Wpisz tylko, gdy zdjęcia nie pochodzą z albumu galerii (autor z albumu podpisze się sam)."
+      - name: link
+        label: Link do wyników lub artykułu
+        type: string
+      - name: link_opis
+        label: Tekst przycisku z linkiem
+        type: string
+        description: "Np. Artykuł w serwisie naszosie.pl"
+      - name: todo
+        label: Braki do uzupełnienia
+        type: text
+        description: "Widoczne na stronie jako TODO. Wyczyść, gdy wszystko będzie uzupełnione."
+      - name: body
+        label: Opis (2–3 zdania)
+        type: rich-text
+
+  # ---------- DYSCYPLINY (O klubie → Czego uczymy) ----------
+  - name: dyscypliny
+    label: Dyscypliny
+    type: collection
+    path: _dyscypliny
+    operations:
+      create: false
+      delete: false
+    view:
+      fields: [title]
+      primary: title
+    fields:
+      - name: title
+        label: Dyscyplina
+        type: string
+        readonly: true
+      - name: opis
+        label: Krótki opis (kafelek na stronie O klubie)
+        type: text
+      - name: zdjecie
+        label: Zdjęcie kafelka i nagłówka
+        type: image
+      - name: zdjecie_opis
+        label: Co widać na zdjęciu
+        type: string
+      - name: todo
+        label: Braki do uzupełnienia
+        type: text
+        description: "Widoczne na stronie jako TODO. Wyczyść po uzupełnieniu opisu."
+      - name: body
+        label: Opis treningów (2–3 zdania)
+        type: rich-text
+
+  # ---------- TRENERZY ----------
+  - name: trenerzy
+    label: Trenerzy
+    type: file
+    path: _data/trenerzy.yml
+    list: true
+    fields:
+      - name: imie
+        label: Imię i nazwisko
+        type: string
+        required: true
+      - name: funkcja
+        label: Funkcja
+        type: string
+        required: true
+        description: "Np. Trener grupy Żak. Kolejność na liście = kolejność na stronie."
+      - name: zdjecie
+        label: Zdjęcie (pion 4:5, najlepiej 640×800 px)
+        type: image
+
+  # ---------- MICHAŁ KWIATKOWSKI ----------
+  - name: kwiatkowski
+    label: Michał Kwiatkowski
+    type: file
+    path: _data/kwiatkowski.yml
+    fields:
+      - name: zapowiedz
+        label: Zapowiedź (pokazuje się też na stronie O klubie)
+        type: text
+      - name: zdjecie
+        label: Duże zdjęcie
+        type: image
+      - name: zdjecie_opis
+        label: Co widać na zdjęciu
+        type: string
+      - name: zdjecie_autor
+        label: Autor zdjęcia
+        type: string
+      - name: biografia
+        label: Biografia
+        type: rich-text
+      - name: kafelki
+        label: Najważniejsze sukcesy (kafelki)
+        type: object
+        list:
+          max: 4
+        fields:
+          - name: liczba
+            label: Duży napis (rok lub liczba)
+            type: string
+          - name: opis
+            label: Opis
+            type: string
+      - name: juniorzy
+        label: Oś czasu – juniorzy
+        type: object
+        list: true
+        fields:
+          - name: rok
+            label: Rok
+            type: number
+          - name: opis
+            label: Wynik
+            type: string
+      - name: elita
+        label: Oś czasu – elita
+        type: object
+        list: true
+        fields:
+          - name: rok
+            label: Rok
+            type: number
+          - name: opis
+            label: Wynik
+            type: string
+      - name: galeria
+        label: Galeria
+        type: image
+        options:
+          multiple: true
+          unique: true
+      - name: galeria_autor
+        label: Autor zdjęć galerii
+        type: string
+      - name: link_zespol
+        label: Link do strony zespołu
+        type: string
+
+  # ---------- AKTUALNOŚCI ----------
+  - name: aktualnosci
+    label: Aktualności
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, kategoria]
+      primary: title
+    fields:
+      - name: title
+        label: Tytuł
+        type: string
+        required: true
+      - name: kategoria
+        label: Kategoria
+        type: select
+        required: true
+        options:
+          values: [Szosa, Tor, Przełaj, Szkoły, Z życia klubu, Partnerzy]
+      - name: zdjecie
+        label: Zdjęcie
+        type: image
+      - name: zdjecie_opis
+        label: Co widać na zdjęciu
+        type: string
+      - name: zdjecie_podpis
+        label: Podpis pod zdjęciem (opcjonalnie)
+        type: string
+      - name: data_do_uzupelnienia
+        label: Data do sprawdzenia
+        type: boolean
+        description: "Zaznaczone = zamiast daty widać „[data]”."
+      - name: body
+        label: Treść
+        type: rich-text
+        options:
+          preserve:
+            - { start: "{{", end: "}}" }
+            - { start: "{%", end: "%}" }
