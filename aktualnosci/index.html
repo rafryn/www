@@ -11,7 +11,7 @@ title: Aktualności
 <section class="wrap" style="padding-bottom:56px">
   <article class="feature">
     <a href="{{ pierwszy.url | relative_url }}">
-      <img src="{{ pierwszy.zdjecie | relative_url }}" alt="{{ pierwszy.zdjecie_opis }}">
+      {% include obraz.html src=pierwszy.zdjecie alt=pierwszy.zdjecie_opis loading="eager" sizes="(max-width:800px) 100vw, 576px" %}
       <div class="feature-body">
         <span class="meta">{{ pierwszy.kategoria }} · {% if pierwszy.data_do_uzupelnienia %}[data]{% else %}{% include data.html d=pierwszy.date %}{% endif %}</span>
         <span class="card-title" style="font-size:clamp(26px,3vw,36px);line-height:1.1">{{ pierwszy.title }}</span>

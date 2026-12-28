@@ -1,8 +1,12 @@
 # Menu główne – kolejność = kolejność na stronie
 - nazwa: O klubie
   adres: /o-klubie/
+- nazwa: Michał Kwiatkowski
+  adres: /michal-kwiatkowski/
 - nazwa: Aktualności
   adres: /aktualnosci/
+- nazwa: Galeria
+  adres: /galeria/
 - nazwa: Partnerzy
   adres: /partnerzy/
 - nazwa: Kontakt

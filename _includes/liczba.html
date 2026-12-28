@@ -1,0 +1,9 @@
+{%- comment -%} Liczba z poprawną polską odmianą, np. „1 zdjęcie”, „3 zdjęcia”, „12 zdjęć”.
+Użycie: {% include liczba.html n=5 jeden="zdjęcie" kilka="zdjęcia" wiele="zdjęć" %} {%- endcomment -%}
+{%- assign _n = include.n | default: 0 | plus: 0 -%}
+{%- assign _d = _n | modulo: 10 -%}
+{%- assign _h = _n | modulo: 100 -%}
+{%- if _n == 1 -%}{{ _n }} {{ include.jeden }}
+{%- elsif _d >= 2 and _d <= 4 and _h < 12 -%}{{ _n }} {{ include.kilka }}
+{%- elsif _d >= 2 and _d <= 4 and _h > 14 -%}{{ _n }} {{ include.kilka }}
+{%- else -%}{{ _n }} {{ include.wiele }}{%- endif -%}

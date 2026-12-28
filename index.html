@@ -14,7 +14,7 @@ title: Strona główna
       </div>
     </div>
     <figure style="margin:0">
-      <img class="photo photo-hero" src="{{ '/assets/img/meta-radosc.jpg' | relative_url }}" alt="Zawodniczka Copernicusa cieszy się na mecie z rozłożonymi rękami">
+      {% include obraz.html src="/assets/img/meta-radosc.jpg" alt="Zawodniczka Copernicusa cieszy się na mecie z rozłożonymi rękami" class="photo photo-hero" loading="eager" priorytet=true sizes="(max-width:800px) 100vw, 552px" %}
     </figure>
   </div>
 </section>
@@ -30,7 +30,7 @@ title: Strona główna
 
 <section class="wrap section">
   <div class="split">
-    <img class="photo photo-md" src="{{ '/assets/img/szkoly-start.jpg' | relative_url }}" alt="Kilkaset dzieci pod bramą startową Copernicus podczas szkolnych zawodów" loading="lazy">
+    {% include obraz.html src="/assets/img/szkoly-start.jpg" alt="Kilkaset dzieci pod bramą startową Copernicus podczas szkolnych zawodów" class="photo photo-md" sizes="(max-width:800px) 100vw, 552px" %}
     <div class="stack">
       <h2 class="h h-lg">Od szkolnego wyścigu do reprezentacji Polski</h2>
       <p class="text">Co roku, wspólnie z Gminą Miasta Toruń, organizujemy Mistrzostwa Torunia w kolarstwie dla szkół podstawowych – na starcie staje około 200 dzieci. Odwiedzamy też szkoły w powiecie toruńskim. Najlepsi z naszych wychowanków ścigają się dziś w zespołach zawodowych.</p>

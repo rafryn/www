@@ -1,0 +1,70 @@
+---
+layout: default
+---
+{%- assign albumy = site.albumy | where: 'dyscyplina', page.kategoria | sort: 'date' | reverse -%}
+{%- assign opis_dl = content | strip -%}
+<section class="wrap" style="padding-top:56px;padding-bottom:40px">
+  <a class="back" href="{{ '/o-klubie/' | relative_url }}#czego-uczymy">← Czego uczymy</a>
+  <div class="split split-end">
+    <div class="stack">
+      <p class="eyebrow">Dyscyplina</p>
+      <h1 class="h h-xxl">{{ page.title }}</h1>
+    </div>
+    <div class="stack">
+      <p class="text">{{ page.opis }}</p>
+      {% if opis_dl != '' %}<div class="prose">{{ content }}</div>{% endif %}
+      {% if page.todo and page.todo != '' %}<p class="todo-block"><b>TODO:</b> {{ page.todo }}</p>{% endif %}
+    </div>
+  </div>
+</section>
+<div class="wrap">
+  {% include obraz.html src=page.zdjecie alt=page.zdjecie_opis class="photo photo-md" loading="eager" sizes="(max-width:1200px) 100vw, 1152px" %}
+</div>
+
+<section class="wrap section">
+  <div class="row-between">
+    <h2 class="h h-lg">Zdjęcia: {{ page.title | downcase }}</h2>
+    <a href="{{ '/galeria/' | relative_url }}?d={{ page.kategoria }}" style="font-weight:600">Wszystkie albumy →</a>
+  </div>
+  {%- assign licznik = 0 -%}
+  <div class="thumbs">
+    {%- for a in albumy -%}
+      {%- capture kiedy -%}{% if a.data_do_uzupelnienia %}{{ a.date | date: "%Y" }}{% else %}{% include data.html d=a.date %}{% endif %}{%- endcapture -%}
+      {%- for z in a.zdjecia -%}
+        {%- if licznik < 24 -%}
+          {%- assign o = '' -%}
+          {%- for x in a.opisy -%}{%- if x.plik == z -%}{%- assign o = x.opis -%}{%- endif -%}{%- endfor -%}
+          {%- capture alt -%}{% if o != '' %}{{ o }}{% else %}{{ a.title }} – zdjęcie {{ forloop.index }}{% endif %}{%- endcapture -%}
+          {%- capture podpis -%}{{ alt }} · {{ a.title }}, {{ kiedy }}{%- endcapture -%}
+          {% include zdjecie-galerii.html src=z alt=alt podpis=podpis autor=a.autor grupa=page.kategoria sizes="(max-width:560px) 50vw, 280px" klasa="thumb" %}
+          {%- assign licznik = licznik | plus: 1 -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endfor -%}
+    {%- if licznik == 0 and page.brak_zdjec -%}
+      {% include zdjecie-galerii.html src=page.brak_zdjec alt="TODO: zdjęcia z tej dyscypliny" grupa=page.kategoria sizes="(max-width:560px) 50vw, 280px" klasa="thumb" %}
+    {%- endif -%}
+  </div>
+  {%- if licznik == 0 -%}<p class="todo-block" style="margin-top:20px">TODO: brak zdjęć w tej dyscyplinie – dodaj album w panelu treści i wybierz dyscyplinę „{{ page.title }}”.</p>{%- endif -%}
+  {%- if albumy.size > 0 -%}
+  <h3 class="h h-sm" style="margin:40px 0 4px">Albumy</h3>
+  <ul class="wins" style="max-width:820px">
+    {%- for a in albumy -%}
+    <li class="win"><a href="{{ a.url | relative_url }}" style="grid-template-columns:96px 1fr">
+      {% include obraz.html src=a.zdjecia.first alt="" class="win-photo" sizes="96px" %}
+      <span class="win-body"><span class="win-name">{{ a.title }}</span><span class="win-event">{% if a.data_do_uzupelnienia %}TODO: data{% else %}{% include data.html d=a.date %}{% endif %} · {% include liczba.html n=a.zdjecia.size jeden="zdjęcie" kilka="zdjęcia" wiele="zdjęć" %}</span></span>
+    </a></li>
+    {%- endfor -%}
+  </ul>
+  {%- endif -%}
+</section>
+
+{%- assign wyniki = site.osiagniecia | where: 'dyscyplina', page.kategoria | sort: 'kolejnosc' -%}
+{%- if wyniki.size > 0 -%}
+<section class="band-white" style="border-bottom:0">
+  <div class="wrap section">
+    <h2 class="h h-lg" style="margin-bottom:24px">Osiągnięcia: {{ page.title | downcase }}</h2>
+    <ul class="wins" style="max-width:820px">{% for o in wyniki %}{% include karta-osiagniecia.html o=o %}{% endfor %}</ul>
+  </div>
+</section>
+{%- endif -%}

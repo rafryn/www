@@ -2,7 +2,7 @@
 <div class="logos{% if include.duze %} logos-lg{% endif %}">
   {% for p in include.lista %}
   <div class="logo-tile">
-    {% if p.logo and p.logo != "" %}<img src="{{ p.logo | relative_url }}" alt="{{ p.nazwa }}">{% else %}{{ p.nazwa }}{% endif %}
+    {% if p.logo and p.logo != "" %}<img src="{{ p.logo | relative_url }}" alt="{{ p.nazwa }}" loading="lazy" decoding="async">{% else %}{{ p.nazwa }}{% endif %}
   </div>
   {% endfor %}
 </div>

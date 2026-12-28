@@ -1,0 +1,17 @@
+{%- comment -%}
+  Ustala autora i album zdjęcia na podstawie albumów galerii – to samo zdjęcie wgrane raz
+  ma ten sam podpis wszędzie (galeria, dyscyplina, osiągnięcie).
+  Wynik w zmiennych: _autor, _album (album z tym zdjęciem albo puste), _opis (opis zdjęcia z albumu).
+  Użycie: {% include autor-zdjecia.html src=... domyslny=... %}
+{%- endcomment -%}
+{%- assign _autor = include.domyslny | default: '' -%}
+{%- assign _album = nil -%}
+{%- assign _opis = '' -%}
+{%- for _a in site.albumy -%}
+  {%- if _a.zdjecia contains include.src -%}
+    {%- assign _album = _a -%}
+    {%- if _a.autor and _a.autor != '' -%}{%- assign _autor = _a.autor -%}{%- endif -%}
+    {%- for _o in _a.opisy -%}{%- if _o.plik == include.src -%}{%- assign _opis = _o.opis -%}{%- endif -%}{%- endfor -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}

@@ -9,7 +9,7 @@ title: O klubie
   </div>
 </section>
 <div class="wrap">
-  <img class="photo photo-md" src="{{ '/assets/img/druzyna-morze.jpg' | relative_url }}" alt="Drużyna Copernicusa w pomarańczowych strojach z rowerami nad morzem">
+  {% include obraz.html src="/assets/img/druzyna-morze.jpg" alt="Drużyna Copernicusa w pomarańczowych strojach z rowerami nad morzem" class="photo photo-md" loading="eager" sizes="(max-width:1200px) 100vw, 1152px" %}
 </div>
 
 <section class="wrap section">
@@ -17,7 +17,8 @@ title: O klubie
     <div class="stack">
       <p class="eyebrow">Patron</p>
       <h2 class="h h-lg">Michał Kwiatkowski</h2>
-      <p class="text">Mistrz świata, wielokrotny mistrz Polski i drużynowy mistrz świata. Wychowanek toruńskiego kolarstwa, który dał akademii swoje nazwisko.</p>
+      <p class="text">{{ site.data.kwiatkowski.zapowiedz }}</p>
+      <a class="btn btn-line" style="align-self:flex-start" href="{{ '/michal-kwiatkowski/' | relative_url }}">Poznaj Michała</a>
     </div>
     <div class="stack">
       <p class="eyebrow">Co robimy</p>
@@ -27,43 +28,43 @@ title: O klubie
   </div>
 </section>
 
-<section class="band-white">
+<section class="band-white" id="czego-uczymy">
   <div class="wrap section">
     <h2 class="h h-lg" style="margin-bottom:36px">Czego uczymy</h2>
     <div class="grid-3">
-      <div class="stack-sm">
-        <img class="photo" style="height:240px" src="{{ '/assets/img/jazda-druzynowa.jpg' | relative_url }}" alt="Drużynowa jazda na czas zawodników Copernicusa" loading="lazy">
-        <h3 class="h h-md" style="margin-top:8px">Szosa</h3>
-        <p class="text" style="font-size:16px">Wyścigi ze startu wspólnego i jazda na czas, także drużynowa. Wytrzymałość, taktyka, jazda w grupie.</p>
+      {%- assign dyscypliny = site.dyscypliny | sort: 'kolejnosc' -%}
+      {%- for d in dyscypliny %}
+      <div class="tile">
+        <a href="{{ d.url | relative_url }}">
+          {% include obraz.html src=d.zdjecie alt=d.zdjecie_opis class="photo" sizes="(max-width:700px) 100vw, 360px" %}
+          <h3 class="h h-md" style="margin-top:8px">{{ d.title }}</h3>
+          <p class="text" style="font-size:16px">{{ d.opis }}</p>
+          <span class="tile-more">Opis i zdjęcia <span aria-hidden="true">→</span></span>
+        </a>
       </div>
-      <div class="stack-sm">
-        <img class="photo" style="height:240px" src="{{ '/assets/img/tor.jpg' | relative_url }}" alt="Zawodniczka na torze kolarskim" loading="lazy">
-        <h3 class="h h-md" style="margin-top:8px">Tor</h3>
-        <p class="text" style="font-size:16px">Dyscyplina, w której zdobyliśmy najwięcej medali mistrzostw Europy i świata. Szybkość i precyzja.</p>
-      </div>
-      <div class="stack-sm">
-        <img class="photo" style="height:240px" src="{{ '/assets/img/przelaj.jpg' | relative_url }}" alt="Zawodnik na trasie przełajowej" loading="lazy">
-        <h3 class="h h-md" style="margin-top:8px">Przełaj i MTB</h3>
-        <p class="text" style="font-size:16px">Technika w terenie i panowanie nad rowerem – najlepsza szkoła dla młodszych kategorii.</p>
-      </div>
+      {%- endfor %}
     </div>
   </div>
 </section>
 
-<section class="wrap section">
+<section class="wrap section" id="osiagniecia">
   <div class="split split-top">
     <div class="stack">
       <h2 class="h h-lg">Najważniejsze osiągnięcia</h2>
-      <dl class="facts">
-        <div><dt>Mistrz świata juniorów na torze</dt><dd>Dominik Ratajczak</dd></div>
-        <div><dt>Mistrzyni Europy młodzieżowców na torze</dt><dd>Oliwia Gerc</dd></div>
-        <div><dt>Mistrzowie Europy juniorów na torze</dt><dd>Michał Gałka, Kacper Walkowiak</dd></div>
-        <div><dt>Brązowy medal mistrzostw świata juniorów na szosie</dt><dd>Jan Jackowiak</dd></div>
+      <ul class="wins">
+        {%- assign osiagniecia = site.osiagniecia | sort: 'kolejnosc' -%}
+        {%- for o in osiagniecia %}
+        {% include karta-osiagniecia.html o=o %}
+        {%- endfor %}
+      </ul>
+      <dl class="facts facts-sum">
         <div><dt>9 zwycięstw w Pucharach Narodów</dt><dd>D. Ratajczak, H. Grygowski, K. Mientki, J. Jackowiak, M. Okrucińska</dd></div>
         <div><dt>510 medali mistrzostw Polski i MMM</dt><dd>w ciągu 12 lat</dd></div>
       </dl>
     </div>
-    <img class="photo photo-tall" src="{{ '/assets/img/reprezentacja.jpg' | relative_url }}" alt="Zawodnik w stroju reprezentacji Polski cieszy się na mecie" loading="lazy">
+    <div class="sticky-photo">
+      {% include obraz.html src="/assets/img/reprezentacja.jpg" alt="Zawodnik w stroju reprezentacji Polski cieszy się na mecie" class="photo photo-tall" sizes="(max-width:800px) 100vw, 552px" %}
+    </div>
   </div>
 </section>
 
@@ -73,7 +74,8 @@ title: O klubie
     <div class="grid-coaches">
       {% for t in site.data.trenerzy %}
       <div class="stack-sm">
-        <img class="person-photo" src="{{ t.zdjecie | relative_url }}" alt="{{ t.imie }} – {{ t.funkcja }}" width="640" height="800" loading="lazy" decoding="async">
+        {%- capture alt -%}{{ t.imie }} – {{ t.funkcja }}{%- endcapture -%}
+        {% include obraz.html src=t.zdjecie alt=alt class="person-photo" width="640" height="800" sizes="(max-width:560px) 50vw, 260px" %}
         <b class="coach-name">{{ t.imie }}</b>
         <span class="meta coach-role">{{ t.funkcja }}</span>
       </div>

@@ -1,0 +1,54 @@
+---
+layout: default
+---
+{%- assign kat = site.data.kategorie | where: 'id', page.dyscyplina | first -%}
+{%- assign opis = content | strip -%}
+{%- assign glowne = page.zdjecia.first -%}
+{%- include autor-zdjecia.html src=glowne domyslny=page.autor_zdjec -%}
+<article class="wrap" style="padding-top:56px;padding-bottom:96px">
+  <a class="back" href="{{ '/o-klubie/' | relative_url }}#osiagniecia">← Najważniejsze osiągnięcia</a>
+  <div class="split split-top">
+    <div>
+      <div class="main-photo">
+        {%- capture podpis -%}{% if _opis != '' %}{{ _opis }}{% else %}{{ page.zawodnicy }} – {{ page.tytul }}{% endif %}{%- endcapture -%}
+        {% include zdjecie-galerii.html src=glowne alt=podpis podpis=podpis autor=_autor grupa="osiagniecie" sizes="(max-width:800px) 100vw, 552px" loading="eager" %}
+      </div>
+      <p class="credit">Fot. {% include todo.html v=_autor brak="autor zdjęcia" %}{% if _album %} · z albumu <a href="{{ _album.url | relative_url }}">{{ _album.title }}</a>{% endif %}</p>
+      {%- if page.zdjecia.size > 1 -%}
+      <div class="photo-row">
+        {%- for z in page.zdjecia offset:1 -%}
+          {%- include autor-zdjecia.html src=z domyslny=page.autor_zdjec -%}
+          {%- capture alt -%}{% if _opis != '' %}{{ _opis }}{% else %}{{ page.zawodnicy }} – zdjęcie {{ forloop.index | plus: 1 }}{% endif %}{%- endcapture -%}
+          {% include zdjecie-galerii.html src=z alt=alt autor=_autor grupa="osiagniecie" sizes="(max-width:800px) 33vw, 180px" klasa="thumb" %}
+        {%- endfor -%}
+      </div>
+      {%- endif -%}
+    </div>
+    <div class="stack">
+      <p class="medal medal-{{ page.medal }}" style="font-size:15px">{% include medal.html m=page.medal %}{% if kat %} · {{ kat.nazwa }}{% endif %}</p>
+      <h1 class="h h-xl">{{ page.tytul }}</h1>
+      <p class="lead" style="font-weight:600;color:var(--ink)">{{ page.zawodnicy }}</p>
+      <dl class="detail-facts">
+        <div><dt>Impreza</dt><dd>{% include todo.html v=page.impreza brak="impreza" %}</dd></div>
+        <div><dt>Miejsce</dt><dd>{% include todo.html v=page.miejsce brak="miejsce" %}</dd></div>
+        <div><dt>Data</dt><dd>{% if page.data and page.data != '' %}{% include todo.html v=page.data %}{% else %}<span class="todo">TODO: dokładna data</span>{% if page.rok and page.rok != '' %} ({{ page.rok }}){% endif %}{% endif %}</dd></div>
+        <div><dt>Medal</dt><dd>{% include medal.html m=page.medal %}</dd></div>
+      </dl>
+      {%- if opis != '' -%}<div class="prose">{{ content }}</div>{%- endif -%}
+      {%- if page.todo and page.todo != '' -%}
+        <p class="todo-block"><b>TODO:</b> {{ page.todo }}</p>
+      {%- elsif opis == '' -%}
+        <p class="todo-block"><b>TODO:</b> opis 2–3 zdania</p>
+      {%- endif -%}
+      {%- if page.link and page.link != '' -%}
+        {%- if page.link contains '://' -%}
+        <a class="btn btn-dark" style="align-self:flex-start" href="{{ page.link }}" rel="noopener">{{ page.link_opis | default: 'Wyniki i artykuł' }}<span aria-hidden="true">&nbsp;↗</span></a>
+        {%- else -%}
+        <a class="btn btn-dark" style="align-self:flex-start" href="{{ page.link | relative_url }}">{{ page.link_opis | default: 'Wyniki i artykuł' }} →</a>
+        {%- endif -%}
+      {%- else -%}
+        <p class="todo-block">TODO: link do wyników lub artykułu</p>
+      {%- endif -%}
+    </div>
+  </div>
+</article>

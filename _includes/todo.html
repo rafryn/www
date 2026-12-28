@@ -1,0 +1,5 @@
+{%- comment -%} Wyświetla wartość albo widoczny znacznik TODO. Użycie: {% include todo.html v=page.miejsce brak="miejsce" %} {%- endcomment -%}
+{%- if include.v and include.v != '' -%}
+  {%- assign _v = include.v | append: '' -%}
+  {%- if _v contains 'TODO' -%}<span class="todo">{{ _v }}</span>{%- else -%}{{ _v }}{%- endif -%}
+{%- else -%}<span class="todo">TODO: {{ include.brak }}</span>{%- endif -%}
