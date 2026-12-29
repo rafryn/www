@@ -1,12 +1,15 @@
 # Partnerzy – zgodnie z roll-upem 10/2026.
 # Logo: plik w assets/img/partnerzy/ (PNG z przezroczystym tłem, wysokość ok. 120 px).
 # Kolejność w grupie = kolejność na stronie. Puste logo = wyświetla się nazwa.
+# Wielkość logo zależy od grupy: sponsor główny – największe, sponsorzy strategiczni – średnie, pozostali – standardowe.
 
-glowni:
+glowni:          # Sponsor główny
   - nazwa: MODIVO
     logo: /assets/img/partnerzy/modivo.png
   - nazwa: CCC
     logo: /assets/img/partnerzy/ccc.png
+
+strategiczni:    # Sponsorzy strategiczni
   - nazwa: Kwiato
     logo: /assets/img/partnerzy/kwiato.png
   - nazwa: Ecom

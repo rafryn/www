@@ -322,3 +322,33 @@ html:has(.lb[open]){overflow:hidden}
 /* ---- Michał Kwiatkowski: „Patron Akademii” i biografia w jednej kolumnie ---- */
 .eyebrow-lg{font-size:20px;font-weight:800}
 .bio{max-width:760px;margin:0 auto}
+
+/* ---- logotypy: wielkość kafla zależy od pakietu (sponsor główny > strategiczni > pozostali) ----
+   Stała liczba kolumn w każdym zakresie szerokości (zastępuje auto-fill z reguł .logos i .logos-lg wyżej),
+   dzięki czemu kafel wyższego pakietu jest zawsze szerszy niż kafel niższego. */
+.logos+.logos{margin-top:12px}
+.logos-md .logo-tile{height:115px}
+.logos-md .logo-tile img{max-height:58px}
+.logos-lg{grid-template-columns:repeat(4,minmax(0,1fr))}
+.logos-md{grid-template-columns:repeat(5,minmax(0,1fr))}
+.logos:not(.logos-lg):not(.logos-md){grid-template-columns:repeat(6,minmax(0,1fr))}
+@media (max-width:1199px){
+  .logos-lg{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .logos-md{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .logos:not(.logos-lg):not(.logos-md){grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media (max-width:1023px){
+  .logos-lg{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .logos-md{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .logos:not(.logos-lg):not(.logos-md){grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:767px){
+  .logos-lg{grid-template-columns:1fr}
+  .logos-md{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .logos:not(.logos-lg):not(.logos-md){grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:539px){
+  .logos-md{grid-template-columns:1fr}
+  .logos-md .logo-tile img{max-width:70%;max-height:48px}
+  .logos:not(.logos-lg):not(.logos-md){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
