@@ -13,4 +13,4 @@ Najważniejsze zmiany:
 - **aktualności w jednym miejscu** – wyniki, zawody i życie klubu,
 - **osobna strona dla partnerów** – z informacją, jak można wesprzeć młodych kolarzy.
 
-Ta wersja jest testowa i czeka na akceptację Zarządu.
+Ta wersja jest testowa.

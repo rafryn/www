@@ -314,3 +314,11 @@ html:has(.lb[open]){overflow:hidden}
 .tl-items{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:17px;line-height:1.5;color:var(--text)}
 .stat-text{font-size:17px;line-height:1.4;color:#E8E4DE}
 @media (max-width:560px){.stats-2{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}.stats-2 .stat-num{font-size:40px}.stats-2 .stat-text{font-size:15px}}
+
+/* ---- zapisy: tekst nad ramką „Zgłoś dziecko e-mailem” ---- */
+.signup-mail{flex:1 1 480px;min-width:0;scroll-margin-top:24px}
+.signup-lead{font-weight:600;margin-bottom:18px}
+
+/* ---- Michał Kwiatkowski: „Patron Akademii” i biografia w jednej kolumnie ---- */
+.eyebrow-lg{font-size:20px;font-weight:800}
+.bio{max-width:760px;margin:0 auto}

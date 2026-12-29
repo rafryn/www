@@ -39,7 +39,6 @@ przez Zarząd (Flashscore/PAP, naszosie.pl, LZS, PKOl) – warto je przeczytać 
 | Gdzie | Co |
 |---|---|
 | Strona główna → Kategorie szkoleniowe | wiek dla kategorii Młodzik, Junior młodszy, Junior – `[wiek]` w `index.html` |
-| Zapisy → Częste pytania | 4 odpowiedzi `[Odpowiedź klubu]` w `zapisy/index.html` |
 | Partnerzy → Porozmawiajmy o współpracy | przycisk `[Pobierz katalog (PDF)]` – brak pliku katalogu |
 | Aktualności → Mistrzostwa Torunia szkół podstawowych | treść `[Dopisz: …]` i data |
 | Aktualności → Jan Jackowiak z brązem MŚ juniorów | treść `[Dopisz szczegóły: …]` i data |
