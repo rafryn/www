@@ -1,12 +1,14 @@
 # Strona „Michał Kwiatkowski” (/michal-kwiatkowski/) – edytowana w panelu treści.
-zapowiedz: "Mistrz świata, wielokrotny mistrz Polski i drużynowy mistrz świata. Wychowanek toruńskiego kolarstwa, który dał akademii swoje nazwisko."
+zapowiedz: "Mistrz świata, wielokrotny mistrz Polski i drużynowy mistrz świata. Wychowanek toruńskiego kolarstwa, który dał Akademii swoje nazwisko."
 zdjecie: /assets/img/kwiatkowski/TODO-kwiatkowski-glowne.jpg
 zdjecie_opis: "TODO: zdjęcie Michała Kwiatkowskiego"
 zdjecie_autor: "TODO: autor zdjęcia"
 biografia: |
-  Michał Kwiatkowski pochodzi z miejscowości Działyń koło Golubia-Dobrzynia. Jest wychowankiem SMS Toruń oraz TKK Pacific. Pierwsze sukcesy odniósł w 2007 roku, a rok później w Kapsztadzie (RPA) został mistrzem świata juniorów w jeździe na czas. Dziś jest jednym z najbardziej utytułowanych polskich kolarzy.
+  Jest wychowankiem SMS Toruń, z którym Akademia szeroko współpracuje.
 
-  „Kwiato” jest rozpoznawalny wśród kibiców kolarstwa i sportu w całej Polsce. Wspiera Tour de Pologne, we współpracy z Czesławem Langiem, oraz inne ważne imprezy kolarskie.
+  Pierwsze poważne sukcesy międzynarodowe odniósł w 2007 roku, a rok później w Kapsztadzie (RPA) został mistrzem świata juniorów w jeździe na czas. Dziś jest jednym z najbardziej utytułowanych polskich kolarzy.
+
+  „Kwiato” jest rozpoznawalny wśród kibiców kolarstwa i sportu w całej Polsce. Wspiera Tour de Pologne, we współpracy z Czesławem Langiem, oraz inne ważne lokalne imprezy kolarskie. Co najważniejsze, jest założycielem Akademii Kolarskiej Copernicus.
 kafelki:
   - liczba: "2014"
     opis: "Mistrz świata elity"
@@ -28,6 +30,18 @@ juniorzy:
   - rok: 2008
     opis: "Mistrz świata w jeździe na czas, Kapsztad"
 elita:
+  - rok: 2009
+    opis: "Mistrz Polski młodzieżowców (U23) ze startu wspólnego, Dolsk"
+  - rok: 2009
+    opis: "Zwycięstwo etapowe w Wyścigu Dookoła Słowacji"
+  - rok: 2010
+    opis: "4. miejsce w wyścigu Szlakiem Grodów Piastowskich, 3. miejsce na etapie Tour de l'Avenir"
+  - rok: 2011
+    opis: "3. miejsce w klasyfikacji generalnej Three Days of De Panne, Driedaagse van West-Vlaanderen i Tour du Poitou-Charentes"
+  - rok: 2012
+    opis: "2. miejsce w klasyfikacji generalnej Tour de Pologne, po drodze koszulka lidera"
+  - rok: 2012
+    opis: "Wicemistrz Polski w jeździe indywidualnej na czas, zwycięstwo w prologu Driedaagse van West-Vlaanderen"
   - rok: 2013
     opis: "Mistrz świata w drużynowej jeździe na czas (Omega Pharma-Quick Step), Florencja"
   - rok: 2013
