@@ -11,7 +11,7 @@ title: Zapisy
     <div class="signup-info">
       <div class="info-item">
         <h2 class="h h-sm">Kogo przyjmujemy</h2>
-        <p class="text" style="font-size:16px">Dzieci od 10. roku życia (kategorie Żak i Młodzik). Starsze kategorie wiekowe przyjmujemy po kontakcie z trenerem oraz przesłaniu wyników sportowych i badań wydolnościowych.</p>
+        <p class="text" style="font-size:16px">Dzieci od 10. roku życia (kategorie Żak i Młodzik). Starsze kategorie wiekowe przyjmujemy po kontakcie z trenerem, który powie, jakie wyniki i dokumenty są potrzebne.</p>
       </div>
       <div class="info-item">
         <h2 class="h h-sm">Gdzie trenujemy</h2>
@@ -42,9 +42,10 @@ title: Zapisy
         </div>
         <span class="copy-msg meta" role="status" aria-live="polite"></span>
       </div>
-      <p class="meta">W wiadomości podaj imię i nazwisko dziecka, datę urodzenia, dyscyplinę (jeśli już wiesz) i numer telefonu do rodzica.</p>
-      <p class="meta">Zgłaszasz zawodnika ze starszej kategorii? Napisz, gdzie trenuje i jakie ma wyniki sportowe – trener odpowie, jakie dokumenty przesłać.</p>
+      <p class="meta">W wiadomości podaj imię i rok urodzenia dziecka, dyscyplinę (jeśli już wiesz) i numer telefonu do rodzica. Nie wysyłaj e-mailem wyników badań ani informacji o zdrowiu.</p>
+      <p class="meta">Zgłaszasz zawodnika ze starszej kategorii? Napisz, gdzie trenuje i jakie ma wyniki sportowe. Trener powie, jakie dokumenty pokazać na miejscu.</p>
       <p class="meta">Wolisz porozmawiać? Zadzwoń: <a href="tel:{{ site.kontakt.telefon | remove: ' ' }}">{{ site.kontakt.telefon }}</a>.</p>
+      <p class="meta">Pisząc do nas, przekazujesz dane swoje i dziecka. <a href="{{ '/prywatnosc/#nabor' | relative_url }}">Zobacz, co z nimi robimy</a>.</p>
       </div>
     </div>
   </div>
@@ -55,19 +56,16 @@ title: Zapisy
     <h2 class="h h-lg" style="margin-bottom:28px">Częste pytania</h2>
     <details><summary>Czy dziecko musi mieć rower szosowy?</summary><p>Nie. Klub zapewnia rower na sezon, jeśli trener dopuści zawodnika lub zawodniczkę do startów.</p></details>
     <details><summary>Czy można zapisać się w trakcie sezonu?</summary><p>Tak. Dla najmłodszych kategorii zawsze prowadzimy treningi wprowadzające do dyscypliny.</p></details>
-    <details><summary>Jakie badania są potrzebne?</summary><p>Badania u lekarza sportowego z pozytywną opinią oraz zgoda rodzica na udział w treningach i zawodach.</p></details>
+    <details><summary>Jakie badania są potrzebne?</summary><p>Badania u lekarza sportowego z pozytywną opinią oraz zgoda rodzica na udział w treningach i zawodach. Dokumenty pokazujesz trenerowi na miejscu, nie wysyłasz ich e-mailem.</p></details>
     <details><summary>Czy dziecko musi startować w zawodach?</summary><p>Nie. W najmłodszych kategoriach bawimy się sportem i nie ma wymogu startów. Trener dopuszcza zawodnika do startów, ale ostatecznie to rodzice decydują, czy dziecko stanie na starcie.</p></details>
+    <details><summary>Jak klub dba o bezpieczeństwo dzieci?</summary><p>Opisują to <a href="{{ '/ochrona-maloletnich/' | relative_url }}">Standardy ochrony małoletnich</a>: kto może pracować z dziećmi, jak wyglądają wyjazdy i komu zgłosić problem.</p></details>
   </div>
 </section>
 
-<section class="wrap" style="padding-bottom:88px;max-width:820px" id="rodo">
-  <h2 class="h h-md" style="margin-bottom:16px">Informacja o przetwarzaniu danych osobowych</h2>
+<section class="wrap" style="padding-top:64px;padding-bottom:88px;max-width:820px" id="rodo">
+  <h2 class="h h-md" style="margin-bottom:16px">Informacja o danych osobowych</h2>
   <div class="rodo">
-    <p><b>Administrator:</b> Uczniowski Klub Sportowy Copernicus Toruń, {{ site.kontakt.adres }}, e‑mail: <a href="mailto:{{ site.kontakt.email }}">{{ site.kontakt.email }}</a>, tel. <a href="tel:{{ site.kontakt.telefon | remove: ' ' }}">{{ site.kontakt.telefon }}</a>.</p>
-    <p><b>Cel i podstawa:</b> odpowiedź na wiadomość w sprawie naboru i kontakt w sprawie treningu – działania na żądanie osoby przed przystąpieniem do klubu (art. 6 ust. 1 lit. b RODO) oraz prawnie uzasadniony interes klubu w prowadzeniu naboru (art. 6 ust. 1 lit. f RODO).</p>
-    <p><b>Odbiorcy:</b> wiadomość przekazujemy trenerowi właściwej grupy treningowej. Dane mogą być przetwarzane przez dostawcę poczty elektronicznej klubu.</p>
-    <p><b>Okres przechowywania:</b> do zakończenia naboru, nie dłużej niż 12 miesięcy od otrzymania wiadomości; w razie przyjęcia – zgodnie z zasadami członkostwa.</p>
-    <p><b>Prawa:</b> dostęp do danych, sprostowanie, usunięcie, ograniczenie przetwarzania, sprzeciw, skarga do Prezesa UODO. Wnioski w sprawie danych prosimy kierować na adres <a href="mailto:{{ site.kontakt.email }}?subject=Dane%20osobowe">{{ site.kontakt.email }}</a>. Podanie danych jest dobrowolne, ale niezbędne do odpowiedzi na wiadomość.</p>
+    <p>Administratorem danych jest Uczniowski Klub Sportowy Copernicus Toruń, ul. {{ site.kontakt.adres }}. Danych z wiadomości używamy, żeby odpowiedzieć i umówić trening. Usuwamy je najpóźniej po 12 miesiącach. Masz prawo dostępu do danych, ich poprawienia i usunięcia oraz prawo sprzeciwu. Pełna informacja: <a href="{{ '/prywatnosc/' | relative_url }}">Prywatność</a>.</p>
   </div>
 </section>
 

@@ -20,6 +20,9 @@ trenerzy, strona Michała Kwiatkowskiego i aktualności.
 | Trenerzy | panel → *Trenerzy* (`_data/trenerzy.yml`) |
 | Strona Michała Kwiatkowskiego | panel → *Michał Kwiatkowski* (`_data/kwiatkowski.yml`) |
 | Aktualności | panel → *Aktualności* (`_posts/`) |
+| Ochrona małoletnich: osoby do kontaktu, uchwała | panel → *Ochrona małoletnich* (`_data/ochrona.yml`) |
+| Standardy ochrony małoletnich: treść | `ochrona-maloletnich/standardy/index.md` (pełna), `ochrona-maloletnich/index.html` (dla dzieci), `ochrona-maloletnich/formularze/index.html` |
+| Prywatność (RODO) | `prywatnosc/index.md`, skrót na dole `zapisy/index.html` |
 | Dane kontaktowe, włączenie/wyłączenie wersji testowej | `_config.yml` |
 | Pozycje w menu | `_data/menu.yml` |
 | Partnerzy i logotypy | `_data/partnerzy.yml` |
@@ -28,6 +31,7 @@ trenerzy, strona Michała Kwiatkowskiego i aktualności.
 | Podstrony | `index.html`, `o-klubie/`, `michal-kwiatkowski/`, `galeria/`, `aktualnosci/`, `partnerzy/`, `zapisy/` |
 | Wygląd albumu, osiągnięcia, dyscypliny | `_layouts/album.html`, `osiagniecie.html`, `dyscyplina.html` |
 | Kolory i wygląd | `assets/css/style.css` (na górze pliku) |
+| Czcionki | `assets/fonts` – na naszej stronie, bez serwerów Google |
 | Powiększanie zdjęć, menu na telefonie, filtr galerii | `assets/js/strona.js` |
 | Zdjęcia | `assets/img` |
 | Konfiguracja panelu treści | `.pages.yml` |

@@ -55,6 +55,12 @@
     });
   });
 
+  /* ---- Przycisk „Drukuj” (Ochrona małoletnich) ---- */
+  document.querySelectorAll('[data-drukuj]').forEach(function (btn) {
+    btn.hidden = false;
+    btn.addEventListener('click', function () { window.print(); });
+  });
+
   /* ---- Filtr albumów według dyscypliny (Galeria) ---- */
   var bar = document.querySelector('[data-filtr]');
   if (bar) {

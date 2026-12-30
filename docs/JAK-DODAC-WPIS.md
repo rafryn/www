@@ -42,6 +42,6 @@ Kolejne akapity oddzielaj pustą linią.
 Szosa · Tor · Przełaj · Szkoły · Z życia klubu · Partnerzy
 
 ## Zasady
-- Zdjęcia dzieci tylko ze zgodą rodziców na publikację wizerunku.
+- Zdjęcia dzieci tylko ze zgodą rodziców na publikację wizerunku (wzór: *Ochrona małoletnich → Formularze*, formularz 4).
 - Nie wpisuj danych osobowych poza imieniem i nazwiskiem zawodnika oraz wynikiem.
 - Pomyłka? Każda zmiana ma historię – w zakładce **Commits** można ją cofnąć.

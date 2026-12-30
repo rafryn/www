@@ -18,9 +18,6 @@
   <title>{% if _tytul and _tytul != '' and page.url != "/" %}{{ _tytul }} – {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ _opis | strip_newlines | escape }}">
   {% if site.wersja_testowa %}<meta name="robots" content="noindex, nofollow">{% endif %}
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <script type="application/ld+json">
   {
