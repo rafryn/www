@@ -23,6 +23,7 @@ trenerzy, strona Michała Kwiatkowskiego i aktualności.
 | Dane kontaktowe, włączenie/wyłączenie wersji testowej | `_config.yml` |
 | Pozycje w menu | `_data/menu.yml` |
 | Partnerzy i logotypy | `_data/partnerzy.yml` |
+| Katalog dla sponsorów (przycisk „Pobierz katalog”) | `assets/pdf/copernicus-oferta-marketingowa.pdf` – nowy katalog wgraj pod tą samą nazwą i popraw rozmiar w napisie przycisku (`partnerzy/index.html`). Z Illustratora eksportuj PDF bez opcji „Zachowaj możliwości edycji w programie Illustrator” (ang. *Preserve Illustrator Editing Capabilities*) i ze zdjęciami ok. 150 ppi – inaczej plik ma ok. 200 MB zamiast ok. 7 MB |
 | Nazwy dyscyplin w galerii (filtr) | `_data/kategorie.yml` |
 | Podstrony | `index.html`, `o-klubie/`, `michal-kwiatkowski/`, `galeria/`, `aktualnosci/`, `partnerzy/`, `zapisy/` |
 | Wygląd albumu, osiągnięcia, dyscypliny | `_layouts/album.html`, `osiagniecie.html`, `dyscyplina.html` |

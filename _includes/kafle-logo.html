@@ -1,5 +1,6 @@
-{%- comment -%} Siatka logotypów. Użycie: {% include kafle-logo.html lista=site.data.partnerzy.glowni duze=true %} {%- endcomment -%}
-<div class="logos{% if include.duze %} logos-lg{% endif %}">
+{%- comment -%} Siatka logotypów. Użycie: {% include kafle-logo.html lista=site.data.partnerzy.glowni duze=true %}
+   (duze=true – sponsor główny, srednie=true – sponsorzy strategiczni, bez parametru – pozostali) {%- endcomment -%}
+<div class="logos{% if include.duze %} logos-lg{% elsif include.srednie %} logos-md{% endif %}">
   {% for p in include.lista %}
   <div class="logo-tile">
     {% if p.logo and p.logo != "" %}<img src="{{ p.logo | relative_url }}" alt="{{ p.nazwa }}" loading="lazy" decoding="async">{% else %}{{ p.nazwa }}{% endif %}

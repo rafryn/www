@@ -5,13 +5,18 @@ title: Partnerzy
 <section class="wrap" style="padding-top:72px;padding-bottom:48px">
   <div class="split split-end">
     <h1 class="h h-xxl">Partnerzy</h1>
-    <p class="text">Dzięki firmom, które nas wspierają, młodzi zawodnicy mają sprzęt, wyjazdy na wyścigi i zgrupowania. Dziękujemy – i zapraszamy kolejnych.</p>
+    <p class="text">Dzięki firmom, które nas wspierają, młodzi zawodnicy mają sprzęt, wyjazdy na wyścigi i zgrupowania. Dziękujemy, że możemy z Wami rozwijać kolarstwo w Polsce.</p>
   </div>
 </section>
 
 <section class="wrap">
-  <h2 class="h h-md" style="margin-bottom:16px">Sponsorzy główni</h2>
+  <h2 class="h h-md" style="margin-bottom:16px">Sponsor główny</h2>
   {% include kafle-logo.html lista=site.data.partnerzy.glowni duze=true %}
+
+  <div class="logo-group">
+    <h2 class="h h-md">Sponsorzy strategiczni</h2>
+    {% include kafle-logo.html lista=site.data.partnerzy.strategiczni srednie=true %}
+  </div>
 
   <div class="logo-group">
     <h2 class="h h-md">Partnerzy</h2>
@@ -33,7 +38,7 @@ title: Partnerzy
   <h2 class="h h-lg" style="margin-bottom:12px">Gdzie widać Twoją markę</h2>
   <p class="text" style="max-width:640px;margin-bottom:40px">Stroje zawodników, flota klubowa, media społecznościowe i wydarzenia, które przyciągają rodziny z całego regionu.</p>
   <div class="grid-4">
-    <div class="stat"><span class="stat-num" style="font-size:44px">8400+</span><span class="stat-label">obserwujących na Facebooku</span></div>
+    <div class="stat"><span class="stat-num" style="font-size:44px">9000+</span><span class="stat-label">obserwujących na Facebooku</span></div>
     <div class="stat"><span class="stat-num" style="font-size:44px">1000+</span><span class="stat-label">uczestników Festiwalu Rowerowego</span></div>
     <div class="stat"><span class="stat-num" style="font-size:44px">7</span><span class="stat-label">oklejonych aut klubowych</span></div>
     <div class="stat"><span class="stat-num" style="font-size:44px">500+</span><span class="stat-label">wejść na stronę miesięcznie</span></div>
@@ -76,7 +81,7 @@ title: Partnerzy
       <h2 class="h h-lg">Porozmawiajmy o współpracy</h2>
       <p class="text">Pełna oferta z wizualizacjami strojów i floty jest w katalogu. Chętnie przygotujemy też propozycję szytą na miarę.</p>
       <div class="btns">
-        <a class="btn btn-orange" href="#kontakt">[Pobierz katalog (PDF)]</a>
+        <a class="btn btn-orange" href="{{ '/assets/pdf/copernicus-oferta-marketingowa.pdf' | relative_url }}" download="Copernicus-oferta-marketingowa.pdf">Pobierz katalog (PDF, 7,3&nbsp;MB)</a>
         <a class="btn btn-line" href="mailto:{{ site.kontakt.email }}?subject=Wsp%C3%B3%C5%82praca%20partnerska">Napisz do nas</a>
       </div>
       <p class="meta">Współpraca partnerska: {{ site.kontakt.partnerzy_osoba }}, {{ site.kontakt.partnerzy_funkcja }} – <a href="tel:{{ site.kontakt.partnerzy_telefon | remove: ' ' }}">{{ site.kontakt.partnerzy_telefon }}</a></p>
