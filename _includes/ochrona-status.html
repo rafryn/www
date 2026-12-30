@@ -1,0 +1,7 @@
+{%- comment -%} Napis „Projekt” do czasu uchwały Zarządu, potem numer i data uchwały (dane: _data/ochrona.yml) {%- endcomment -%}
+{%- assign o = site.data.ochrona -%}
+{%- if o.przyjete -%}
+<p class="meta status-ochrony">Przyjęte uchwałą Zarządu nr {% include todo.html v=o.uchwala brak="numer uchwały" %} z {% include todo.html v=o.data brak="data uchwały" %} · Następny przegląd: {% include todo.html v=o.przeglad brak="termin przeglądu" %}</p>
+{%- else -%}
+<p class="todo-block status-ochrony"><b>Projekt.</b> Standardy zaczną obowiązywać, gdy przyjmie je Zarząd. Telefony zaufania działają już teraz.</p>
+{%- endif -%}

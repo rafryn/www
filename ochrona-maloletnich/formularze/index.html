@@ -1,0 +1,123 @@
+---
+layout: default
+title: Formularze do druku
+opis: "Karta interwencji, rejestr zdarzeń, oświadczenie personelu i zgoda na publikację wizerunku – formularze UKS Copernicus Toruń do druku."
+---
+{%- comment -%} Każdy formularz (.arkusz) drukuje się na osobnej kartce A4. Pusta kratka: <i class="kratka"></i> {%- endcomment -%}
+<section class="wrap formularze">
+  <div class="no-print">
+    <a class="back" href="{{ '/ochrona-maloletnich/' | relative_url }}">← Ochrona małoletnich</a>
+    <h1 class="h h-xl">Formularze do druku</h1>
+    {% include ochrona-status.html %}
+    <ul class="spis-formularzy">
+      <li><a href="#karta">1. Karta interwencji</a></li>
+      <li><a href="#rejestr">2. Rejestr zdarzeń</a></li>
+      <li><a href="#personel">3. Oświadczenie osoby z personelu</a></li>
+      <li><a href="#wizerunek">4. Zgoda na publikację wizerunku</a></li>
+    </ul>
+    <button type="button" class="btn btn-line btn-sm" data-drukuj hidden>Drukuj wszystkie (4 kartki)</button>
+    <p class="meta" style="margin-top:12px">Potrzebujesz jednego? W oknie drukowania wybierz tylko jego stronę: 1, 2, 3 albo 4. Wypełnionej karty i rejestru nie wysyłaj komunikatorem.</p>
+  </div>
+
+  <article class="arkusz" id="karta">
+    <p class="arkusz-klub">UKS Copernicus Toruń · formularz 1 · poufne</p>
+    <h2 class="h h-md">Karta interwencji</h2>
+    <dl class="pola">
+      <div class="pol"><dt>Numer karty</dt><dd></dd></div>
+      <div class="pol"><dt>Data i godzina zgłoszenia</dt><dd></dd></div>
+      <div class="pol"><dt>Dziecko: imię i nazwisko</dt><dd></dd></div>
+      <div class="pol"><dt>Kategoria wiekowa</dt><dd></dd></div>
+      <div class="caly"><dt>Kto zgłasza: imię i nazwisko, funkcja, telefon (albo „anonimowo”)</dt><dd></dd></div>
+      <div class="caly"><dt>Kogo dotyczy podejrzenie</dt><dd class="wybor"><span><i class="kratka"></i>osoba z personelu</span><span><i class="kratka"></i>inne dziecko</span><span><i class="kratka"></i>opiekun lub dom</span><span><i class="kratka"></i>osoba z zewnątrz</span><span><i class="kratka"></i>nie wiadomo</span></dd></div>
+      <div class="caly wys-3"><dt>Co się stało: kiedy, gdzie, kto brał udział, co widziała lub usłyszała osoba zgłaszająca</dt><dd></dd></div>
+      <div class="caly wys-2"><dt>Słowa dziecka, najlepiej dosłownie</dt><dd></dd></div>
+      <div class="caly wys-2"><dt>Co zrobiliśmy od razu: bezpieczeństwo, pomoc medyczna, odsunięcie osoby</dt><dd></dd></div>
+      <div class="caly wys-1"><dt>Rozmowa z opiekunem: data, z kim, ustalenia</dt><dd></dd></div>
+      <div class="caly wys-1"><dt>Kogo zawiadomiliśmy, kiedy i w jaki sposób</dt><dd class="wybor"><span><i class="kratka"></i>Policja</span><span><i class="kratka"></i>prokuratura</span><span><i class="kratka"></i>sąd rodzinny</span><span><i class="kratka"></i>ośrodek pomocy</span><span><i class="kratka"></i>nikogo, bo:</span></dd></div>
+      <div class="caly wys-2"><dt>Plan wsparcia dziecka: co, kto, do kiedy</dt><dd></dd></div>
+      <div class="caly wys-1"><dt>Sprawdzenie po 30 dniach i wnioski dla klubu</dt><dd></dd></div>
+      <div class="pol"><dt>Data zamknięcia sprawy</dt><dd></dd></div>
+      <div class="pol"><dt>Podpis koordynatora</dt><dd></dd></div>
+    </dl>
+  </article>
+
+  <article class="arkusz" id="rejestr">
+    <p class="arkusz-klub">UKS Copernicus Toruń · formularz 2 · poufne</p>
+    <h2 class="h h-md">Rejestr zdarzeń</h2>
+    <p class="arkusz-tekst">Prowadzi go koordynator. Nie wpisuj nazwisk, tylko numer karty interwencji.</p>
+    <table class="rejestr">
+      <thead><tr><th>Nr karty</th><th>Data zgłoszenia</th><th>Rodzaj zdarzenia</th><th>Zawiadomiona instytucja i data</th><th>Data zamknięcia</th><th>Podpis</th></tr></thead>
+      <tbody>
+        {%- for i in (1..12) %}
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+  </article>
+
+  <article class="arkusz" id="personel">
+    <p class="arkusz-klub">UKS Copernicus Toruń · formularz 3</p>
+    <h2 class="h h-md">Oświadczenie osoby z personelu</h2>
+    <dl class="pola">
+      <div class="pol"><dt>Imię i nazwisko</dt><dd></dd></div>
+      <div class="pol"><dt>Funkcja w klubie</dt><dd></dd></div>
+    </dl>
+    <ol class="arkusz-tekst">
+      <li>Znam Standardy ochrony małoletnich w UKS Copernicus Toruń i będę ich przestrzegać.</li>
+      <li>Wiem, że podejrzenie krzywdzenia dziecka zgłaszam koordynatorowi tego samego dnia, a przy zagrożeniu życia lub zdrowia dzwonię pod 112.</li>
+      <li>W ciągu ostatnich 20 lat poza Polską i państwem mojego obywatelstwa: <span class="wybor"><span><i class="kratka"></i>nie mieszkałam / nie mieszkałem nigdzie</span><span><i class="kratka"></i>mieszkałam / mieszkałem w:</span></span><span class="linia"></span>Dołączam informacje z rejestrów karnych tych państw albo oświadczenie z art. 21 ust. 7 ustawy z 13 maja 2016 r. o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich.</li>
+    </ol>
+    <p class="arkusz-tekst"><b>Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.</b></p>
+    <dl class="pola">
+      <div class="pol"><dt>Data</dt><dd></dd></div>
+      <div class="pol"><dt>Podpis</dt><dd></dd></div>
+    </dl>
+    <h3 class="h h-sm">Wypełnia koordynator</h3>
+    <table class="rejestr sprawdzenie">
+      <thead><tr><th>Sprawdzenie przed rozpoczęciem pracy</th><th>Data</th></tr></thead>
+      <tbody>
+        <tr><td><i class="kratka"></i>Rejestr Sprawców Przestępstw na Tle Seksualnym, rejestr z dostępem ograniczonym (wydruk w aktach)</td><td></td></tr>
+        <tr><td><i class="kratka"></i>rejestr osób wpisanych przez Państwową Komisję (wydruk w aktach)</td><td></td></tr>
+        <tr><td><i class="kratka"></i>informacja z Krajowego Rejestru Karnego</td><td></td></tr>
+        <tr><td><i class="kratka"></i>dokumenty z zagranicy, jeśli dotyczy</td><td></td></tr>
+        <tr><td><i class="kratka"></i>uprawnienia i kwalifikacje</td><td></td></tr>
+        <tr><td><i class="kratka"></i>szkolenie ze Standardów</td><td></td></tr>
+        <tr><td><b>Może pracować z dziećmi od dnia</b></td><td></td></tr>
+      </tbody>
+    </table>
+    <dl class="pola">
+      <div class="pol"><dt>Podpis koordynatora</dt><dd></dd></div>
+    </dl>
+    <p class="arkusz-tekst">Administratorem danych jest Uczniowski Klub Sportowy Copernicus Toruń, ul. {{ site.kontakt.adres }}. Danych wymaga art. 21 ustawy z 13 maja 2016 r. (art. 6 ust. 1 lit. c i art. 10 RODO). Bez nich nie można pracować z dziećmi. Pełna informacja i Twoje prawa: strona klubu, zakładka „Prywatność”.</p>
+  </article>
+
+  <article class="arkusz" id="wizerunek">
+    <p class="arkusz-klub">UKS Copernicus Toruń · formularz 4</p>
+    <h2 class="h h-md">Zgoda na publikację wizerunku</h2>
+    <dl class="pola">
+      <div class="pol"><dt>Zawodniczka lub zawodnik: imię i nazwisko</dt><dd></dd></div>
+      <div class="pol"><dt>Rodzic lub opiekun, gdy zawodnik nie ma 18 lat</dt><dd></dd></div>
+    </dl>
+    <p class="arkusz-tekst">Zgadzam się, żeby Uczniowski Klub Sportowy Copernicus Toruń robił i rozpowszechniał zdjęcia i filmy z wizerunkiem tej osoby z treningów, zawodów, obozów i wydarzeń klubu. Zaznacz każdy wiersz osobno.</p>
+    <table class="rejestr zgody">
+      <thead><tr><th>Gdzie i jak</th><th>Tak</th><th>Nie</th></tr></thead>
+      <tbody>
+        <tr><td>strona internetowa klubu</td><td><i class="kratka"></i></td><td><i class="kratka"></i></td></tr>
+        <tr><td>profile klubu na Facebooku i Instagramie</td><td><i class="kratka"></i></td><td><i class="kratka"></i></td></tr>
+        <tr><td>materiały dla sponsorów i partnerów, np. katalog, plakaty, ulotki</td><td><i class="kratka"></i></td><td><i class="kratka"></i></td></tr>
+        <tr><td>sprawozdania i promocja dotacji: Miasto Toruń, Województwo Kujawsko-Pomorskie, Fundacja LOTTO, Ministerstwo Sportu i Turystyki</td><td><i class="kratka"></i></td><td><i class="kratka"></i></td></tr>
+        <tr><td>podpisanie zdjęcia imieniem i nazwiskiem</td><td><i class="kratka"></i></td><td><i class="kratka"></i></td></tr>
+      </tbody>
+    </table>
+    <ul class="arkusz-tekst">
+      <li>Zgoda jest dobrowolna i bezpłatna. Odmowa nie wpływa na treningi, starty ani sprzęt.</li>
+      <li>Obowiązuje przez czas członkostwa w klubie i [2 lata] po jego zakończeniu, chyba że wcześniej ją wycofasz.</li>
+      <li>Możesz ją wycofać w każdej chwili e-mailem na {{ site.kontakt.email }}. Zdjęcia usuniemy ze strony i profili klubu w ciągu [7 dni]. Wycofanie nie wpływa na zgodność z prawem wcześniejszej publikacji, a wydrukowanych materiałów nie da się cofnąć.</li>
+      <li>Administratorem danych jest Uczniowski Klub Sportowy Copernicus Toruń, ul. {{ site.kontakt.adres }}. Podstawą jest zgoda (art. 6 ust. 1 lit. a RODO). Pełna informacja i Twoje prawa: strona klubu, zakładka „Prywatność”.</li>
+    </ul>
+    <dl class="pola">
+      <div class="pol"><dt>Data i podpis rodzica lub opiekuna albo pełnoletniego zawodnika</dt><dd></dd></div>
+      <div class="pol"><dt>Podpis zawodnika, który ma 13–17 lat</dt><dd></dd></div>
+    </dl>
+  </article>
+</section>

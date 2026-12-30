@@ -9,6 +9,7 @@ Panel pozwala zmieniać treści strony w przeglądarce, bez programisty i bez zn
 | Dyscypliny | O klubie → Czego uczymy + strony Szosa / Tor / Przełaj i MTB |
 | Trenerzy | O klubie → Trenerzy |
 | Michał Kwiatkowski | strona Michał Kwiatkowski + zapowiedź na O klubie |
+| Ochrona małoletnich | osoby do kontaktu i numer uchwały na stronach Ochrona małoletnich |
 | Aktualności | Aktualności i strona główna |
 
 Adres panelu dla tej strony: **https://app.pagescms.org/github/rafryn/www**
@@ -62,7 +63,7 @@ w zewnętrznej chmurze – klubowi nie jest potrzebny.
 
 - **Repozytorium jest publiczne.** Każde wgrane zdjęcie jest dostępne publicznie – także po
   usunięciu ze strony (zostaje w historii zmian). Wgrywaj tylko zdjęcia, na które klub ma
-  zgodę rodziców na publikację wizerunku dziecka.
+  zgodę rodziców na publikację wizerunku dziecka (wzór: strona *Ochrona małoletnich → Formularze*, formularz 4).
 - **Wyłącz lokalizację w aparacie telefonu**, którym robisz zdjęcia klubowe:
   iPhone – *Ustawienia → Prywatność i ochrona → Usługi lokalizacji → Aparat → Nigdy*;
   Android – *Aparat → Ustawienia → Tagi lokalizacji* (wyłącz). Automat usuwa GPS ze zdjęć na

@@ -1,0 +1,11 @@
+# Ochrona małoletnich – dane na stronach /ochrona-maloletnich/ (edycja w panelu: „Ochrona małoletnich”).
+# Puste pole = na stronie widać znacznik TODO. Zmiana tutaj zmienia wersję pełną, wersję dla dzieci i formularze.
+przyjete: false             # true dopiero po uchwale Zarządu – znika wtedy napis „Projekt”
+uchwala: ""                 # numer uchwały, np. 1/2027
+data: ""                    # data uchwały, np. 12 stycznia 2027 r.
+przeglad: ""                # termin następnego przeglądu, najpóźniej 2 lata po uchwale, np. styczeń 2029 r.
+koordynator: ""             # imię i nazwisko
+koordynator_telefon: ""     # np. +48 600 000 000
+zastepca: ""
+zastepca_telefon: ""
+email: ""                   # osobna skrzynka, którą czytają tylko koordynator i zastępca

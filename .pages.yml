@@ -236,6 +236,46 @@ content:
         options:
           path: assets/img/trenerzy
 
+  # ---------- OCHRONA MAŁOLETNICH ----------
+  - name: ochrona
+    label: Ochrona małoletnich
+    type: file
+    path: _data/ochrona.yml
+    fields:
+      - name: przyjete
+        label: Standardy przyjęte uchwałą Zarządu
+        type: boolean
+        description: "Zaznacz dopiero po uchwale. Ze strony zniknie wtedy napis „Projekt”."
+      - name: uchwala
+        label: Numer uchwały
+        type: string
+        description: "Np. 1/2027"
+      - name: data
+        label: Data uchwały
+        type: string
+        description: "Np. 12 stycznia 2027 r."
+      - name: przeglad
+        label: Termin następnego przeglądu
+        type: string
+        description: "Najpóźniej 2 lata po uchwale, np. styczeń 2029 r."
+      - name: koordynator
+        label: Koordynator (imię i nazwisko)
+        type: string
+      - name: koordynator_telefon
+        label: Telefon koordynatora
+        type: string
+        description: "Np. +48 600 000 000"
+      - name: zastepca
+        label: Zastępca (imię i nazwisko)
+        type: string
+      - name: zastepca_telefon
+        label: Telefon zastępcy
+        type: string
+      - name: email
+        label: E-mail do zgłoszeń
+        type: string
+        description: "Osobna skrzynka, którą czytają tylko koordynator i zastępca."
+
   # ---------- MICHAŁ KWIATKOWSKI ----------
   - name: kwiatkowski
     label: Michał Kwiatkowski

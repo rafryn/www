@@ -1,0 +1,16 @@
+{%- comment -%} Koordynator i zastępca z telefonami (dane: _data/ochrona.yml) {%- endcomment -%}
+{%- assign o = site.data.ochrona -%}
+<dl class="facts osoby">
+  <div>
+    <dt>{% include todo.html v=o.koordynator brak="imię i nazwisko" %}</dt>
+    <dd>koordynator ochrony małoletnich{% if o.koordynator_telefon and o.koordynator_telefon != '' %}, tel. <a href="tel:{{ o.koordynator_telefon | remove: ' ' }}">{{ o.koordynator_telefon }}</a>{% else %}, tel. <span class="todo">TODO: telefon</span>{% endif %}</dd>
+  </div>
+  <div>
+    <dt>{% include todo.html v=o.zastepca brak="imię i nazwisko" %}</dt>
+    <dd>zastępca koordynatora{% if o.zastepca_telefon and o.zastepca_telefon != '' %}, tel. <a href="tel:{{ o.zastepca_telefon | remove: ' ' }}">{{ o.zastepca_telefon }}</a>{% else %}, tel. <span class="todo">TODO: telefon</span>{% endif %}</dd>
+  </div>
+  <div>
+    <dt>E-mail</dt>
+    <dd>{% if o.email and o.email != '' %}<a href="mailto:{{ o.email }}">{{ o.email }}</a>{% else %}<span class="todo">TODO: osobna skrzynka</span>{% endif %} – czytają go tylko te dwie osoby</dd>
+  </div>
+</dl>

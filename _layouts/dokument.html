@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{%- comment -%} Strona z długim tekstem (Prywatność, Standardy): jedna kolumna, spis treści, przycisk „Drukuj” {%- endcomment -%}
+<article class="wrap dokument">
+  {% if page.wroc %}<a class="back" href="{{ page.wroc | relative_url }}">← {{ page.wroc_tekst }}</a>{% endif %}
+  <p class="drukuj-klub">UKS Copernicus Toruń, ul. {{ site.kontakt.adres }}</p>
+  <h1 class="h h-xl">{{ page.title }}</h1>
+  {% if page.status_ochrony %}{% include ochrona-status.html %}{% endif %}
+  {% if page.drukuj %}<button type="button" class="btn btn-line btn-sm" data-drukuj hidden>{{ page.drukuj }}</button>{% endif %}
+  <div class="prose doc">
+{{ content }}
+  </div>
+</article>

@@ -1,3 +1,15 @@
+/* ===== Czcionki (na naszej stronie, bez serwerów Google – RODO) =====
+   Archivo – nagłówki, Inter – tekst. Licencja OFL, pliki licencji w assets/fonts/.
+   latin = podstawowe litery, latin-ext = polskie znaki (ą, ę, ł…). */
+@font-face{font-family:Archivo;font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(../fonts/archivo-latin-ext-wdth-normal.woff2) format("woff2");
+  unicode-range:U+D,U+20,U+A0,U+100-130,U+132-151,U+154-17F,U+18F,U+192,U+19D,U+1A0-1A1,U+1AF-1B0,U+1C4-1DC,U+1E6-1E7,U+1EA-1EB,U+1FA-21B,U+22A-22D,U+230-233,U+237,U+259,U+272,U+2B9-2BA,U+2BC,U+2C7,U+2C9,U+2DD,U+300-301,U+303-304,U+308-309,U+323,U+1E24-1E25,U+1E62-1E63,U+1E6C-1E6D,U+1E80-1E85,U+1E9E,U+1EF2-1EF9,U+2020,U+20A1,U+20A3-20A4,U+20A6-20A7,U+20A9,U+20AB,U+20AD,U+20B1-20B2,U+20B5,U+20B9-20BA,U+20BC-20BD,U+2113}
+@font-face{font-family:Archivo;font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(../fonts/archivo-latin-wdth-normal.woff2) format("woff2");
+  unicode-range:U+D,U+20-7E,U+A0-FF,U+131,U+152-153,U+1D5-1D8,U+1DB-1DC,U+1FA-1FB,U+22A-22D,U+2BC,U+2C6,U+2DA,U+2DC,U+300-304,U+308-30A,U+323,U+1EA0-1EA1,U+1EA4-1EAD,U+1EB8-1EB9,U+1EBE-1EC7,U+1ECC-1ECD,U+1ED0-1ED9,U+2009,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(../fonts/inter-latin-ext-wght-normal.woff2) format("woff2");
+  unicode-range:U+0,U+20,U+A0,U+100-130,U+132-148,U+14A-151,U+154-1C3,U+1C5-254,U+256-27B,U+27E-284,U+286-290,U+292-2A4,U+2A6-2BA,U+2BC-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-301,U+303-304,U+308-309,U+323,U+1D00,U+1D0D,U+1D1B,U+1D43,U+1D47-1D49,U+1D4D,U+1D4F-1D50,U+1D52,U+1D56-1D58,U+1D5B,U+1D62-1D65,U+1D9C,U+1DA0,U+1DBB,U+1DBF,U+1E00-1E9B,U+1E9D-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20AF,U+20B1-20B5,U+20B8-20BA,U+20BC-20BF,U+2113,U+2C7C,U+2C7F,U+A7FF}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(../fonts/inter-latin-wght-normal.woff2) format("woff2");
+  unicode-range:U+0,U+20-7E,U+A0-AC,U+AE-FF,U+131,U+152-153,U+1D5-1D8,U+1DB-1DC,U+1DE-1DF,U+1FA-1FB,U+22A-22D,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+300-304,U+308-30A,U+323,U+327,U+1E08-1E09,U+1E2E-1E2F,U+1E4C-1E4F,U+1EA0-1EA1,U+1EA4-1EAD,U+1EB8-1EB9,U+1EBE-1EC7,U+1ECC-1ECD,U+1ED0-1ED9,U+2002,U+2009,U+200B,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2032-2033,U+2039-203A,U+2044,U+20AC,U+2122,U+2191,U+2193,U+2212,U+FEFF}
+
 /* ===== Copernicus – style strony =====
    Kolory i czcionki w jednym miejscu: zmiana tutaj zmienia całą stronę. */
 :root{
@@ -351,4 +363,132 @@ html:has(.lb[open]){overflow:hidden}
   .logos-md{grid-template-columns:1fr}
   .logos-md .logo-tile img{max-width:70%;max-height:48px}
   .logos:not(.logos-lg):not(.logos-md){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+
+/* ===== Dokumenty: Prywatność, Standardy ochrony małoletnich ===== */
+.dokument{max-width:808px;padding-top:56px;padding-bottom:96px}
+.dokument .h-xl{margin-bottom:20px}
+.status-ochrony{margin-bottom:20px}
+.doc{margin-top:32px;font-size:17px;line-height:1.7}
+.doc h2{font-stretch:105%;line-height:1.2;scroll-margin-top:24px}
+.doc h3{font-size:18px;line-height:1.35;color:var(--ink);margin:1.5em 0 .5em}
+.doc ul,.doc ol{margin:0 0 1.1em;padding-left:1.35em}
+.doc li{margin-bottom:.45em}
+.doc table{width:100%;border-collapse:collapse;margin:0 0 1.4em;font-size:16px;line-height:1.55}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:10px 16px 10px 0;border-top:1px solid var(--line)}
+.doc th{font-size:14px;color:var(--muted);border-top:0}
+.doc tr:last-child td{border-bottom:1px solid var(--line)}
+.doc td:last-child,.doc th:last-child{padding-right:0}
+.doc .spis{list-style:none;padding:16px 0;margin-bottom:1.6em;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:16px;columns:2;column-gap:32px}
+.doc .spis li{break-inside:avoid;margin:0}
+.doc .spis a{display:block;padding:5px 0;color:var(--ink);text-decoration:none}
+.doc .spis a:hover{color:var(--orange-text);text-decoration:underline}
+.kroki em{font-style:normal;font-size:15px;color:var(--muted)}
+.ramka{border:1px solid var(--ink);border-radius:var(--radius);padding:20px 24px;margin:32px 0}
+.ramka h2{margin-top:0}
+.ramka p{margin:0}
+.osoby dd{overflow-wrap:anywhere}
+@media (max-width:560px){.doc .spis{columns:1}.doc table{font-size:15px}.doc th,.doc td{padding-right:12px}}
+
+/* ===== Ochrona małoletnich: strona dla dzieci (drukuje się na jednej kartce A4) ===== */
+.pomoc{padding-top:40px;padding-bottom:48px}
+.pomoc h2{margin-bottom:24px}
+.pomoc a.stat-num{color:var(--white);text-decoration:none;font-size:clamp(34px,4.4vw,44px)}
+.pomoc a.stat-num:hover{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:3px;text-underline-offset:6px}
+.najpierw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:40px 48px;margin-bottom:72px}
+.zasady{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:40px 48px}
+.zasada{border-top:2px solid var(--orange);padding-top:16px;font-size:17px;line-height:1.6;color:var(--text)}
+.zasada h2,.zasada h3{color:var(--ink);margin-bottom:12px}
+.zasada .osoby>div:first-child{border-top:0;padding-top:0}
+.zasada ul,.zasada ol{margin:0;padding-left:1.2em}
+.zasada li{margin-bottom:6px}
+.zasada p{margin-top:12px}
+.footer-prawne{display:flex;flex-wrap:wrap;gap:8px 24px}
+
+/* ===== Formularze do druku ===== */
+.formularze{padding-top:56px;padding-bottom:96px}
+.formularze .h-xl{margin-bottom:20px}
+.spis-formularzy{margin:0 0 20px;padding-left:0;list-style:none}
+.spis-formularzy a{display:inline-block;padding:6px 0}
+.arkusz{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,4vw,48px);margin-top:32px;max-width:840px;scroll-margin-top:24px}
+.arkusz-klub{font-size:13px;color:var(--muted);margin-bottom:8px}
+.arkusz h2{margin-bottom:16px}
+.arkusz h3{margin:24px 0 8px}
+.arkusz-tekst{font-size:15px;line-height:1.55;color:var(--text);margin:14px 0}
+ul.arkusz-tekst,ol.arkusz-tekst{padding-left:1.3em}
+.arkusz-tekst li{margin-bottom:6px}
+.pola{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;margin:0}
+.pola .caly{grid-column:1/-1}
+.pola dt{font-size:13px;line-height:1.4;color:var(--muted)}
+.pola dd{margin:0;min-height:30px;border-bottom:1px solid #8C877F}
+.pola .wys-1 dd{min-height:48px}
+.pola .wys-2 dd{min-height:72px}
+.pola .wys-3 dd{min-height:104px}
+.wybor{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;line-height:1.5;padding:4px 0}
+.kratka{display:inline-block;width:14px;height:14px;border:1.5px solid var(--ink);border-radius:2px;margin-right:7px;vertical-align:-2px}
+.linia{display:block;height:28px;border-bottom:1px solid #8C877F;margin-bottom:8px}
+.rejestr{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45}
+.rejestr th,.rejestr td{border:1px solid #8C877F;padding:7px 9px;text-align:left;vertical-align:top}
+.rejestr th{font-size:12px;background:var(--paper)}
+#rejestr td{height:44px}
+.sprawdzenie{margin-bottom:12px}
+.sprawdzenie th:last-child{width:130px}
+.zgody th:not(:first-child),.zgody td:not(:first-child){width:52px;text-align:center}
+.zgody .kratka{margin-right:0}
+@media (max-width:560px){.pola{grid-template-columns:1fr}.rejestr{font-size:13px}#rejestr{overflow-x:auto}#rejestr table{min-width:560px}}
+
+/* ===== Druk ===== */
+.drukuj-klub{display:none}
+@media print{
+  @page{size:A4;margin:14mm 15mm}
+  .test-bar,.site-header,.site-footer,.skip,.no-print,.back,.btn,.spis{display:none!important}
+  body{background:#fff;font-size:10.5pt;line-height:1.45}
+  .wrap{max-width:none;padding-left:0;padding-right:0}
+  .drukuj-klub{display:block;font-size:9pt;color:var(--muted);margin-bottom:6px}
+  .dokument{padding:0}
+  .doc{font-size:10.5pt;line-height:1.45;margin-top:12px}
+  .doc h2{font-size:14pt;margin:1.3em 0 .4em;break-after:avoid}
+  .doc h3{font-size:11pt;margin:1em 0 .3em;break-after:avoid}
+  .doc p:has(+ ul),.doc p:has(+ ol),.doc p:has(+ table){break-after:avoid}
+  .doc table{font-size:10pt;break-inside:avoid}
+  .kroki em{font-size:9.5pt}
+  .doc li,.doc tr,.ramka,.osoby>div{break-inside:avoid}
+  .doc a,.arkusz a{color:inherit;text-decoration:none}
+  .h-xl{font-size:22pt}
+  /* wersja dla dzieci: jedna kartka */
+  .plakat .wrap{padding-top:0!important;padding-bottom:0!important}
+  .plakat .h-xxl{font-size:25pt}
+  .plakat .split{display:block}
+  .plakat .text{font-size:11pt;line-height:1.4;margin-top:4px}
+  .plakat .band-dark{background:none;color:var(--ink);margin:10px 0}
+  .plakat .pomoc h2{font-size:13pt;margin-bottom:6px}
+  .plakat .grid-3{grid-template-columns:repeat(3,1fr);gap:14px}
+  .plakat .stat{padding-top:6px;gap:2px}
+  .plakat .pomoc a.stat-num{color:var(--ink);font-size:19pt}
+  .plakat .stat-text{color:var(--text);font-size:9.5pt;line-height:1.3}
+  .plakat .row-between{margin-bottom:6px}
+  .plakat .h-lg{font-size:14pt}
+  .plakat .najpierw{grid-template-columns:1.25fr 1fr;gap:14px 22px;margin-bottom:12px}
+  .plakat .zasady{grid-template-columns:repeat(3,1fr);gap:12px 18px}
+  .plakat .zasada{font-size:10.5pt;line-height:1.35;padding-top:6px;break-inside:avoid}
+  .plakat .zasada h2,.plakat .zasada h3{font-size:12pt;margin-bottom:4px}
+  .plakat .zasada li{margin-bottom:2px}
+  .plakat .zasada p{margin-top:5px}
+  .plakat .osoby>div{padding:4px 0;border-bottom:0}
+  .plakat .osoby dt{font-size:11pt}
+  .plakat .osoby dd{font-size:9.5pt;line-height:1.35}
+  /* formularze: każdy na osobnej kartce */
+  .formularze{padding:0}
+  .arkusz{border:0;padding:0 1px;margin:0;max-width:none;break-after:page}
+  .arkusz:last-child{break-after:auto}
+  .arkusz-tekst,.wybor{font-size:10pt}
+  .pola{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 24px}
+  .pola dd{min-height:7mm}
+  .pola .wys-1 dd{min-height:10mm}
+  .pola .wys-2 dd{min-height:17mm}
+  .pola .wys-3 dd{min-height:30mm}
+  .rejestr{font-size:9.5pt}
+  #rejestr td{height:15mm}
+  #rejestr table{min-width:0}
 }

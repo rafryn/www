@@ -5,7 +5,7 @@ i – jeśli wybierzesz z niego zdjęcie do osiągnięcia – przy **osiągnięc
 
 ## Zanim zaczniesz
 - Wybierz **do 30 najlepszych zdjęć** – album to wybór, a nie wszystko z karty pamięci.
-- Upewnij się, że klub ma **zgodę rodziców** na publikację wizerunku dzieci widocznych na zdjęciach.
+- Upewnij się, że klub ma **zgodę rodziców** na publikację wizerunku dzieci widocznych na zdjęciach (wzór: *Ochrona małoletnich → Formularze*, formularz 4).
 - Zdjęcia w formacie **JPG** (z telefonu – tak jak są), maksymalnie **5 MB** każde.
   Strona sama je zmniejszy, zrobi lżejsze wersje na telefony i usunie dane GPS.
 - Zapisz **imię i nazwisko autora zdjęć** – pokazuje się pod zdjęciami.

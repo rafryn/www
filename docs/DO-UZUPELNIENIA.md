@@ -1,10 +1,20 @@
 # Do uzupełnienia – brakujące treści i zdjęcia
 
-Stan na 29 grudnia 2026. Na stronie testowej braki są widoczne jako **TODO** (pomarańczowa ramka
+Stan na 30 grudnia 2026. Na stronie testowej braki są widoczne jako **TODO** (pomarańczowa ramka
 albo szara plansza ze zdjęciem) lub jako tekst w **[nawiasach]**. Po uzupełnieniu w panelu
 (https://app.pagescms.org/github/rafryn/www) wyczyść pole **Braki do uzupełnienia** – ramka TODO zniknie.
 
 ## 1. Teksty i dane
+
+### Ochrona małoletnich (panel → Ochrona małoletnich) – przed przełączeniem domeny
+- Koordynator i zastępca: imię, nazwisko, telefon. Osobna skrzynka e-mail tylko dla nich.
+- Uchwała Zarządu: numer, data, termin następnego przeglądu. Potem zaznaczyć „Standardy przyjęte”.
+- Wydrukować i powiesić w siedzibie obie wersje: pełną i dla dzieci (przyciski „Drukuj” na stronie).
+
+### Prywatność i zgody (RODO) – przed przełączeniem domeny
+- Zarząd zatwierdza okresy w [nawiasach]: 3 lata (kontakt, personel), 7 dni i 2 lata (zdjęcia), oraz datę (`prywatnosc/index.md`,
+  `ochrona-maloletnich/formularze/index.html`).
+- Zgody na wizerunek (formularz 4) dla osób na zdjęciach. Zdjęcia bez zgody zdjąć ze strony i z katalogu PDF.
 
 ### Najważniejsze osiągnięcia (panel → Osiągnięcia)
 | Osiągnięcie | Czego brakuje |
@@ -74,8 +84,8 @@ Można je dodać w panelu (Osiągnięcia → nowy wpis) – po sprawdzeniu:
 - MP dwójek i drużyn, Godziesze Wielkie, 12–13 września 2026 (artykuł LZS):
   brąz Mikołaja Legiecia i Igora Juszczaka w jeździe dwójek juniorów;
   brąz drużyny juniorek (Maria Okrucińska, Amelia Szymańska, Maja Tułacz, Laura Chinc);
-  srebro drużyny juniorów młodszych (Stanisław Jackowiak, Maciej Kukowski, Oskar Prusinowski, Aleksander Sobecki);
-  srebro drużyny młodziczek UKS Copernicus Toruń (Agata Kalinowska, Bianka Kwaśniak, Kalina Stańczak, Julia Sztangierska).
+  srebro drużyny juniorów młodszych; srebro drużyny młodziczek UKS Copernicus Toruń
+  (nazwiska młodszych zawodników są w artykule LZS – to repozytorium jest publiczne, więc ich tu nie wpisujemy).
 - ME Lublana 2026: naszosie.pl wymienia relację „srebro Jana Jackowiaka” w wyścigu orlików.
 - Mikołaj Legieć, 2026: wygrany etap Trophée Centre Morbihan (Puchar Narodów) i etap VeloBank Ślęża Tour Dolny Śląsk.
 
