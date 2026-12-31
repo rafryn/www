@@ -20,9 +20,9 @@ albo szara plansza ze zdjęciem) lub jako tekst w **[nawiasach]**. Po uzupełnie
 | Osiągnięcie | Czego brakuje |
 |---|---|
 | Maria Okrucińska – mistrzyni świata juniorek ITT, Montreal 2026 | dokładny dzień startu (jest „wrzesień 2026”), autor i licencja zdjęcia z podium |
-| Dominik Ratajczak – mistrz świata juniorów na torze | rok, miejsce, konkurencja, opis 2–3 zdania, link do wyników, zdjęcie, autor |
-| Oliwia Gerc – złoto ME U-23 na torze, sprint drużynowy, 2025 | dokładna data, opis 2–3 zdania, link do wyników, zdjęcie, autor |
-| Michał Gałka, Kacper Walkowiak – mistrzowie Europy juniorów na torze | rok, miejsce, konkurencja, opis 2–3 zdania, link do wyników, zdjęcie, autor |
+| Dominik Ratajczak – mistrz świata juniorów na torze, Tel Awiw 2022 | dokładna data, konkurencja, opis 2–3 zdania, link do wyników, autor zdjęcia |
+| Oliwia Gerc – złoto ME U-23 na torze, sprint drużynowy, Anadia 2025 | dokładna data, opis 2–3 zdania, link do wyników, zdjęcie, autor |
+| Michał Gałka, Kacper Walkowiak – mistrzowie Europy juniorów na torze, Aigle 2018 | dokładna data, konkurencja, opis 2–3 zdania, link do wyników, zdjęcie, autor |
 | Jan Jackowiak – brąz MŚ juniorów, Kigali 2025 | konkurencja, dokładna data, 1–2 zdania o wyścigu, zdjęcie w lepszej rozdzielczości (obecne ma 400×275 px), autor |
 | Mikołaj Legieć, Amelia Szymańska – srebro ME U19, sztafeta, Lublana 2026 | zdjęcie z dekoracji, autor |
 | Magdalena Polańska – srebro EYOF Skopje 2025, ITT | zdjęcie z dekoracji, autor |
@@ -46,12 +46,11 @@ przez Zarząd (Flashscore/PAP, naszosie.pl, PKOl) – warto je przeczytać przed
 ### Pozostałe braki z wcześniejszej wersji strony
 | Gdzie | Co |
 |---|---|
-| Strona główna → Kategorie szkoleniowe | wiek dla kategorii Młodzik, Junior młodszy, Junior – `[wiek]` w `index.html` |
 | Aktualności → Mistrzostwa Torunia szkół podstawowych | treść `[Dopisz: …]` i data |
 | Aktualności → Jan Jackowiak z brązem MŚ juniorów | treść `[Dopisz szczegóły: …]` i data |
 | Aktualności → Pracujemy nad nową stroną klubu | wpis wspomina formularz zapisów (zostawiony bez zmian, zgodnie z decyzją) |
 
-## 2. Pliki zastępcze TODO- (11 plików)
+## 2. Pliki zastępcze TODO- (10 plików)
 
 Każdy plik to szara plansza z napisem TODO w docelowych proporcjach. Podmień w panelu w miejscu
 z kolumny „Gdzie na stronie” (pole zdjęcia → wgraj prawdziwe zdjęcie → Zapisz), potem plik TODO
@@ -60,8 +59,7 @@ można usunąć z biblioteki *Zdjęcia*.
 | Plik | Jakie zdjęcie | Format | Gdzie na stronie (i w panelu) |
 |---|---|---|---|
 | `assets/img/trenerzy/TODO-piotr-wojciechowski.jpg` | portret Piotra Wojciechowskiego, w stylu pozostałych trenerów | pion 4:5, min. 640×800 px | O klubie → Trenerzy (panel → Trenerzy) |
-| `assets/img/osiagniecia/TODO-ratajczak-ms-juniorow-tor.jpg` | Dominik Ratajczak, MŚ juniorów na torze – dekoracja | poziom 4:3, min. 1600×1200 px | O klubie → Najważniejsze osiągnięcia + strona osiągnięcia (panel → Osiągnięcia) + strona Tor |
-| `assets/img/osiagniecia/TODO-galka-walkowiak-me-juniorow-tor.jpg` | Michał Gałka i Kacper Walkowiak, ME juniorów na torze – dekoracja | poziom 4:3, min. 1600×1200 px | jw. |
+| `assets/img/osiagniecia/TODO-galka-walkowiak-me-juniorow-tor.jpg` | Michał Gałka i Kacper Walkowiak, ME juniorów na torze – dekoracja | poziom 4:3, min. 1600×1200 px | O klubie → Najważniejsze osiągnięcia + strona osiągnięcia (panel → Osiągnięcia) + strona Tor |
 | `assets/img/osiagniecia/TODO-legiec-szymanska-me-2026.jpg` | sztafeta U19 z Mikołajem Legieciem i Amelią Szymańską, ME Lublana 2026 – dekoracja | poziom 4:3, min. 1600×1200 px | O klubie → osiągnięcia + strona osiągnięcia + strona Szosa |
 | `assets/img/osiagniecia/TODO-polanska-eyof-2025.jpg` | Magdalena Polańska, EYOF Skopje 2025 – dekoracja | poziom 4:3, min. 1600×1200 px | jw. |
 | `assets/img/kwiatkowski/TODO-kwiatkowski-glowne.jpg` | duże zdjęcie Michała Kwiatkowskiego | poziom, min. 2000×800 px | Michał Kwiatkowski – zdjęcie pod tytułem (panel → Michał Kwiatkowski → Duże zdjęcie) |

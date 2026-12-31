@@ -65,7 +65,6 @@ p{margin:0}
 .stack-sm{display:flex;flex-direction:column;gap:8px}
 .row-between{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:36px}
 .photo{width:100%;object-fit:cover;border-radius:var(--radius)}
-.photo-hero{height:clamp(300px,42vw,520px)}
 .photo-md{height:clamp(260px,34vw,440px)}
 .photo-tall{height:clamp(320px,48vw,620px)}
 
@@ -128,7 +127,6 @@ p{margin:0}
 .cat-table caption{text-align:left;font-size:13px;font-weight:700;color:var(--muted);padding-bottom:8px}
 .cat-table td{padding:10px 0;border-top:1px solid var(--line)}
 .cat-table tr:last-child td{border-bottom:1px solid var(--line)}
-.cat-table td:last-child{text-align:right;color:var(--muted)}
 .cat-table td:first-child{font-weight:600}
 .facts{margin:0}
 .facts>div{padding:16px 0;border-top:1px solid var(--line)}
@@ -493,12 +491,13 @@ ul.arkusz-tekst,ol.arkusz-tekst{padding-left:1.3em}
   #rejestr table{min-width:0}
 }
 
-/* ---- zdjęcia bez ucinania twarzy ---- */
-/* O klubie: na zdjęciu drużyny twarze są w 18–56% wysokości – kadr przesunięty w górę (przy wymianie zdjęcia sprawdź) */
-.photo-o-klubie{object-position:50% 22%}
-@media (max-width:400px){.photo-o-klubie{height:auto;aspect-ratio:4/3}} /* wąskie telefony: całe zdjęcie, bez przycinania boków */
-/* Osiągnięcia: na zdjęciach z podium twarze są w górnej części – pionowe zdjęcie nie traci głów w kadrze 4:3 */
-.win-photo,.main-photo img{object-position:50% 20%}
+/* ---- zdjęcia w całości, bez ucinania twarzy ---- */
+/* Całe zdjęcie (strona główna, O klubie): wysokość z proporcji pliku – w obraz.html podaj width i height pliku */
+.photo-cale{height:auto}
+/* Podstrona osiągnięcia: zdjęcie w całości, pionowe i poziome; zanim się wczyta – ramka 4:3 */
+.main-photo img{aspect-ratio:auto 4/3}
+/* Miniatury osiągnięć (kadr 4:3): na zdjęciach z podium twarze są w górnej części – pionowe zdjęcie nie traci głów */
+.win-photo{object-position:50% 20%}
 /* Osiągnięcie bez zdjęcia: pusta ramka w karcie (bez zdjęcia zastępczego), podstrona w jednej kolumnie */
 span.win-photo{display:block}
 .split-solo{grid-template-columns:minmax(0,760px)}
