@@ -3,7 +3,7 @@ zawodnicy: "Oliwia Gerc"
 tytul: "Złoty medal mistrzostw Europy U-23 na torze – sprint drużynowy"
 medal: zloto
 impreza: "Mistrzostwa Europy U-23 na torze"
-miejsce: ""
+miejsce: "Anadia (Portugalia)"
 rok: 2025
 data: ""
 dyscyplina: tor

@@ -3,8 +3,8 @@ zawodnicy: "Michał Gałka, Kacper Walkowiak"
 tytul: "Mistrzowie Europy juniorów na torze"
 medal: zloto
 impreza: "Mistrzostwa Europy juniorów na torze"
-miejsce: ""
-rok: ""
+miejsce: "Aigle (Szwajcaria)"
+rok: 2018
 data: ""
 dyscyplina: tor
 kolejnosc: 4
@@ -13,5 +13,5 @@ zdjecia:
 autor_zdjec: ""
 link: ""
 link_opis: ""
-todo: "rok, miejsce, konkurencja, opis 2–3 zdania, link do wyników, autor zdjęcia"
+todo: "dokładna data, konkurencja, opis 2–3 zdania, link do wyników, autor zdjęcia"
 ---
