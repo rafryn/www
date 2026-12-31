@@ -7,7 +7,7 @@ miejsce: "Kumanowo (Macedonia Północna)"
 rok: 2025
 data: "22 lipca 2025"
 dyscyplina: szosa
-kolejnosc: 6
+kolejnosc: 7
 zdjecia:
   - /assets/img/osiagniecia/TODO-polanska-eyof-2025.jpg
 autor_zdjec: ""

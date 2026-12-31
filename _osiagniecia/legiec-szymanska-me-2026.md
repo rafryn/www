@@ -7,7 +7,7 @@ miejsce: "Lublana (Słowenia)"
 rok: 2026
 data: "6 października 2026"
 dyscyplina: szosa
-kolejnosc: 5
+kolejnosc: 6
 zdjecia:
   - /assets/img/osiagniecia/TODO-legiec-szymanska-me-2026.jpg
 autor_zdjec: ""

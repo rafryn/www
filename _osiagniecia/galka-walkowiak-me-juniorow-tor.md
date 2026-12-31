@@ -7,7 +7,7 @@ miejsce: ""
 rok: ""
 data: ""
 dyscyplina: tor
-kolejnosc: 3
+kolejnosc: 4
 zdjecia:
   - /assets/img/osiagniecia/TODO-galka-walkowiak-me-juniorow-tor.jpg
 autor_zdjec: ""

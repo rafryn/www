@@ -162,6 +162,10 @@ content:
           path: assets/img/galeria
           multiple: true
           unique: true
+      - name: zdjecie_opis
+        label: Co widać na głównym zdjęciu
+        type: string
+        description: "Tekst dla osób niewidomych, np. Maria Okrucińska, mistrzyni świata juniorek w jeździe na czas. Puste pole = opis z albumu albo zawodnicy i osiągnięcie."
       - name: autor_zdjec
         label: Autor zdjęć
         type: string
