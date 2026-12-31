@@ -10,7 +10,7 @@ dyscyplina: tor
 kolejnosc: 2
 zdjecia:
   - /assets/img/osiagniecia/dominik-ratajczak.jpg
-zdjecie_opis: "Dominik Ratajczak w tęczowej koszulce mistrza świata z medalami, obok mężczyzna w białej koszuli z logo Copernicus"
+zdjecie_opis: "Dominik Ratajczak"
 autor_zdjec: ""
 link: ""
 link_opis: ""
