@@ -7,7 +7,7 @@ miejsce: "Kigali (Rwanda)"
 rok: 2025
 data: ""
 dyscyplina: szosa
-kolejnosc: 4
+kolejnosc: 5
 zdjecia:
   - /assets/img/podium-ms-juniorow-2025.jpg
 autor_zdjec: ""

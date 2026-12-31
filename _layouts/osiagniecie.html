@@ -4,13 +4,15 @@ layout: default
 {%- assign kat = site.data.kategorie | where: 'id', page.dyscyplina | first -%}
 {%- assign opis = content | strip -%}
 {%- assign glowne = page.zdjecia.first -%}
+{%- assign ma_zdjecie = false -%}{%- if glowne and glowne != '' -%}{%- assign ma_zdjecie = true -%}{%- endif -%}
 {%- include autor-zdjecia.html src=glowne domyslny=page.autor_zdjec -%}
 <article class="wrap" style="padding-top:56px;padding-bottom:96px">
   <a class="back" href="{{ '/o-klubie/' | relative_url }}#osiagniecia">← Najważniejsze osiągnięcia</a>
-  <div class="split split-top">
+  <div class="split split-top{% unless ma_zdjecie %} split-solo{% endunless %}">
+    {%- if ma_zdjecie %}
     <div>
       <div class="main-photo">
-        {%- capture podpis -%}{% if _opis != '' %}{{ _opis }}{% else %}{{ page.zawodnicy }} – {{ page.tytul }}{% endif %}{%- endcapture -%}
+        {%- capture podpis -%}{% if page.zdjecie_opis and page.zdjecie_opis != '' %}{{ page.zdjecie_opis }}{% elsif _opis != '' %}{{ _opis }}{% else %}{{ page.zawodnicy }} – {{ page.tytul }}{% endif %}{%- endcapture -%}
         {% include zdjecie-galerii.html src=glowne alt=podpis podpis=podpis autor=_autor grupa="osiagniecie" sizes="(max-width:800px) 100vw, 552px" loading="eager" %}
       </div>
       <p class="credit">Fot. {% include todo.html v=_autor brak="autor zdjęcia" %}{% if _album %} · z albumu <a href="{{ _album.url | relative_url }}">{{ _album.title }}</a>{% endif %}</p>
@@ -24,6 +26,7 @@ layout: default
       </div>
       {%- endif -%}
     </div>
+    {%- endif %}
     <div class="stack">
       <p class="medal medal-{{ page.medal }}" style="font-size:15px">{% include medal.html m=page.medal %}{% if kat %} · {{ kat.nazwa }}{% endif %}</p>
       <h1 class="h h-xl">{{ page.tytul }}</h1>
