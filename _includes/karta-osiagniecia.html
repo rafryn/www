@@ -1,7 +1,9 @@
 {%- assign _o = include.o -%}
+{%- comment -%} Kadr miniatury z panelu (pole kadr): puste lub gora = domyślny, srodek, dol – np. zbliżenie medalu {%- endcomment -%}
+{%- assign _klasa = 'win-photo' -%}{%- if _o.kadr == 'srodek' or _o.kadr == 'dol' -%}{%- assign _klasa = 'win-photo kadr-' | append: _o.kadr -%}{%- endif -%}
 <li class="win">
   <a href="{{ _o.url | relative_url }}">
-    {% if _o.zdjecia.first and _o.zdjecia.first != '' %}{% include obraz.html src=_o.zdjecia.first alt=_o.zdjecie_opis class="win-photo" sizes="132px" %}{% else %}<span class="win-photo" aria-hidden="true"></span>{% endif %}
+    {% if _o.zdjecia.first and _o.zdjecia.first != '' %}{% include obraz.html src=_o.zdjecia.first alt=_o.zdjecie_opis class=_klasa sizes="132px" %}{% else %}<span class="win-photo" aria-hidden="true"></span>{% endif %}
     <span class="win-body">
       <span class="medal medal-{{ _o.medal }}">{% include medal.html m=_o.medal %} · {% if _o.rok and _o.rok != '' %}{{ _o.rok }}{% else %}TODO: rok{% endif %}</span>
       <span class="win-name">{{ _o.zawodnicy }}</span>

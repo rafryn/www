@@ -166,6 +166,15 @@ content:
         label: Co widać na głównym zdjęciu
         type: string
         description: "Tekst dla osób niewidomych, np. Maria Okrucińska, mistrzyni świata juniorek w jeździe na czas. Puste pole = opis z albumu albo zawodnicy i osiągnięcie."
+      - name: kadr
+        label: Kadr miniatury
+        type: select
+        description: "Którą część głównego zdjęcia pokazać w miniaturze na listach osiągnięć (miniatura ma kadr 4:3, na stronie osiągnięcia zdjęcie jest całe). Puste pole = góra – dobra dla zdjęć z podium. Dół – np. zbliżenie medalu."
+        options:
+          values:
+            - { value: gora, label: Góra (domyślnie) }
+            - { value: srodek, label: Środek }
+            - { value: dol, label: Dół }
       - name: autor_zdjec
         label: Autor zdjęć
         type: string

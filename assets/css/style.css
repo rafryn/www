@@ -498,6 +498,9 @@ ul.arkusz-tekst,ol.arkusz-tekst{padding-left:1.3em}
 .main-photo img{aspect-ratio:auto 4/3}
 /* Miniatury osiągnięć (kadr 4:3): na zdjęciach z podium twarze są w górnej części – pionowe zdjęcie nie traci głów */
 .win-photo{object-position:50% 20%}
+/* Kadr miniatury wybrany w panelu (pole „Kadr miniatury”): środek albo dół zdjęcia, np. zbliżenie medalu */
+.win-photo.kadr-srodek{object-position:50% 50%}
+.win-photo.kadr-dol{object-position:50% 80%}
 /* Osiągnięcie bez zdjęcia: pusta ramka w karcie (bez zdjęcia zastępczego), podstrona w jednej kolumnie */
 span.win-photo{display:block}
 .split-solo{grid-template-columns:minmax(0,760px)}
