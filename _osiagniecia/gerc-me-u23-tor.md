@@ -8,9 +8,12 @@ rok: 2025
 data: ""
 dyscyplina: tor
 kolejnosc: 3
-zdjecia: []
+zdjecia:
+  - /assets/img/osiagniecia/oliwia-gerc.jpg
+zdjecie_opis: "Oliwia Gerc"
+kadr: dol
 autor_zdjec: ""
 link: ""
 link_opis: ""
-todo: "dokładna data, opis 2–3 zdania, link do wyników, zdjęcie, autor zdjęcia"
+todo: "dokładna data, opis 2–3 zdania, link do wyników, autor zdjęcia"
 ---

@@ -9,10 +9,11 @@ data: "22 lipca 2025"
 dyscyplina: szosa
 kolejnosc: 7
 zdjecia:
-  - /assets/img/osiagniecia/TODO-polanska-eyof-2025.jpg
+  - /assets/img/osiagniecia/magdalena-polanska.jpg
+zdjecie_opis: "Magdalena Polańska"
 autor_zdjec: ""
 link: "https://olimpijski.pl/eyof-skopje-2025-dwa-dni-szesc-medali/"
 link_opis: "Artykuł w serwisie olimpijski.pl"
-todo: "zdjęcie z dekoracji, autor zdjęcia"
+todo: "autor zdjęcia"
 ---
 Magdalena Polańska wywalczyła srebrny medal w jeździe indywidualnej na czas podczas XVIII Letniego Olimpijskiego Festiwalu Młodzieży Europy (EYOF) Skopje 2025. Konkurencje kolarskie festiwalu rozgrywano w Kumanowie. Jej srebro było jednym z pięciu medali, które reprezentacja Polski zdobyła drugiego dnia zawodów.
